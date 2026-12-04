@@ -1,6 +1,6 @@
 {
   "title": "Romantasy Books: Spice Ratings, Cliffhangers & Tropes",
-  "id": "datagoosedev/romantasy-books-spice-and-tropes",
+  "id": "bitemporal/romantasy-books-spice-and-tropes",
   "subtitle": "Aggregate non-commercial index of 250 fantasy romance books (154 spice scores, 194 ending checks).",
   "description": "Aggregate CC-BY-NC-4.0 research index of 250 romantasy books and 96 series from RomantasyGuide (https://romantasyguide.com/). Includes verified 0-5 spice scores (154 books), cliffhanger vs. standalone HEA ending verdicts (194 books; 48% cliffhangers), Kindle Unlimited flags, and 1137 trope tags derived from 910 BookTube & BookTok clips. Verbatim timestamped quotes, full reading orders, and spoiler-gated content warnings remain on https://romantasyguide.com/.",
   "licenses": [
