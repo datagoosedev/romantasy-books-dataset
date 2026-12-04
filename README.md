@@ -42,7 +42,7 @@ print(done[["series_name", "author", "published_books", "canonical_url"]])
 - **Spice (`0`–`5`):** Assigned only when verified verbatim across at least **2 independent** BookTube/BookTok video transcripts (`0` = kissing at most, `1` = mild/fade-to-black, `2` = closed door, `3` = open door, `4` = explicit, `5` = very explicit).
 - **Ending (`standalone_hea`, `soft_ending`, `cliffhanger`):** Backed by verbatim reviewer transcript quotes.
 - **Series status (`complete`, `ongoing`):** Verified against official author, publisher, or Wikipedia pages (`>=80%` title coverage required).
-- **Indie disclosure:** `Captivated` (`indie_spotlight=True`) was written by the founder's mother and receives zero ranking or scoring boosts.
+- **Indie disclosure:** `Captivated` (`indie_spotlight=True`) is tagged `Indie pick` (written by the site creator's mom) and receives zero ranking or scoring boosts.
 
 ## License & Attribution
 
