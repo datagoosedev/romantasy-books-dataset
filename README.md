@@ -1,11 +1,12 @@
 # Romantasy Books Verified Dataset (Spice, Endings, Series & Tropes)
 
-Clean, affiliate-free specification dataset covering **95 romantasy (fantasy romance) books** and **39 verified series reading orders**, compiled with **54 cited spice ratings**, **63 cited cliffhanger/ending checks**, and **456 cited trope tags** grounded in **413 BookTube & BookTok video transcripts** on [**RomantasyGuide**](https://romantasyguide.com/).
+Clean, affiliate-free specification dataset covering **108 romantasy (fantasy romance) books** and **50 verified series reading orders**, compiled with **67 cited spice ratings**, **77 cited cliffhanger/ending checks**, and **525 cited trope tags** grounded in **459 BookTube & BookTok video transcripts** on [**RomantasyGuide**](https://romantasyguide.com/).
 
 ## Live Tools & Guides
 
 - **Interactive Trope, Spice & Cliffhanger Finder:** https://romantasyguide.com/finder/
 - **Curated Romantasy Buyer Guides:** https://romantasyguide.com/guides/
+- **Authors & Cited Creators:** https://romantasyguide.com/authors/ and https://romantasyguide.com/creators/
 - **Series Reading Orders:** https://romantasyguide.com/reading-order/
 - **Book-vs-Book Comparisons:** https://romantasyguide.com/compare/
 - **Verification Methodology:** https://romantasyguide.com/methodology/
@@ -15,9 +16,9 @@ Clean, affiliate-free specification dataset covering **95 romantasy (fantasy rom
 
 | File | Records | Format | Description |
 | :--- | :---: | :---: | :--- |
-| `data/romantasy_books.csv` | 95 | CSV | Spice level (`0`–`5`), ending type, series status, page counts, tropes, settings, citation counts, and canonical URLs |
-| `data/romantasy_series.csv` | 39 | CSV | Verified reading order count, series completion status, next announced release, and source URLs |
-| `data/romantasy_catalog.json` | 95 | JSON | Full normalized catalog including verbatim timestamped YouTube & TikTok quotes |
+| `data/romantasy_books.csv` | 108 | CSV | Spice level (`0`–`5`), ending type, series status, KU status, ISBN-13, tropes, content warnings, citation counts, and canonical URLs |
+| `data/romantasy_series.csv` | 50 | CSV | Verified reading order count, series completion status, next announced release, and source URLs |
+| `data/romantasy_catalog.json` | 108 | JSON | Full normalized catalog including verbatim timestamped YouTube & TikTok quotes |
 
 ## Quickstart (Python / pandas)
 

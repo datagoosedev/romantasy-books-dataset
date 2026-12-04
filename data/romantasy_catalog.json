@@ -72,6 +72,16 @@
       "urban_fantasy": "Urban fantasy",
       "mythology_retelling": "Myth retelling",
       "retelling": "Fairy tale retelling"
+    },
+    "content_warnings": {
+      "graphic_violence": "Graphic violence & gore",
+      "torture_captivity": "Torture or harsh captivity",
+      "sexual_assault_noncon": "Sexual assault / non-con themes",
+      "dubcon": "Dubious consent",
+      "abuse_trauma": "Emotional or physical abuse",
+      "death_grief": "Character death & grief",
+      "self_harm_suicide": "Self-harm or suicidal ideation",
+      "body_horror_illness": "Plague, illness, or body horror"
     }
   },
   "books": [
@@ -86,7 +96,8 @@
       "series_status": "ongoing",
       "pages": 626,
       "pub_year": 2016,
-      "isbn13": null,
+      "isbn13": "9781408857885",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -159,6 +170,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Nightmares plague Feyre as her wedding to Tamlin approaches in the suffocating Spring Court. When Rhysand arrives to collect on their monthly debt, she finds an unexpected sanctuary in the starry skies of Velaris.",
       "evidence_videos": [
         {
@@ -200,7 +212,8 @@
       "series_status": "ongoing",
       "pages": 768,
       "pub_year": 2021,
-      "isbn13": null,
+      "isbn13": "9781526602312",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -296,6 +309,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Traumatized by war and bitter over her forced transformation into High Fae, Nesta Archeron is exiled to the House of Wind. There, grueling physical training alongside Cassian forces her to confront the rage eating her alive.",
       "evidence_videos": [
         {
@@ -353,7 +367,8 @@
       "series_status": "ongoing",
       "pages": 454,
       "pub_year": 2015,
-      "isbn13": null,
+      "isbn13": "9781408857861",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae"
       ],
@@ -469,6 +484,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Nineteen-year-old huntress Feyre kills a massive wolf in the winter woods, only for a monstrous creature to drag her across the wall to Prythian as punishment. Behind his beastly mask, her captor Tamlin conceals a curse.",
       "evidence_videos": [
         {
@@ -526,7 +542,8 @@
       "series_status": "ongoing",
       "pages": 720,
       "pub_year": 2017,
-      "isbn13": null,
+      "isbn13": "9781408857908",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -622,6 +639,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Feyre acts the devoted bride in the Spring Court, running a deadly double game to gather vital intelligence on an invading king. As war approaches, she must unite fractious High Lords before Prythian falls to ashes.",
       "evidence_videos": [
         {
@@ -646,7 +664,7 @@
           "channel": "Bookimo ",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=vmcZeMaq0PQ",
-          "views": 98962
+          "views": 98979
         },
         {
           "video_id": "5kH6Ho-2mYY",
@@ -654,7 +672,7 @@
           "channel": "csapunch",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=5kH6Ho-2mYY",
-          "views": 52783
+          "views": 52784
         },
         {
           "video_id": "tt_7700753338752699661",
@@ -679,7 +697,8 @@
       "series_status": null,
       "pages": 532,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781959293187",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -821,6 +840,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "When Prisca accidentally exposes her forbidden ability to freeze time, she flees the king's brutal witch-hunters. Desperate to master her power and stay alive, she strikes a risky deal with an arrogant, lethal mercenary.",
       "evidence_videos": [
         {
@@ -886,7 +906,8 @@
       "series_status": null,
       "pages": 382,
       "pub_year": 2017,
-      "isbn13": null,
+      "isbn13": "9781250085498",
+      "in_kindle_unlimited": null,
       "setting": [
         "south_asian",
         "retelling"
@@ -957,6 +978,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Imprisoned princess Gauri joins forces with Vikram, a cunning enemy prince, to enter the mythical Tournament of Wishes. Competing through deadly trials across a magical city, they wager their lives to reclaim their stolen thrones.",
       "evidence_videos": [
         {
@@ -998,7 +1020,8 @@
       "series_status": null,
       "pages": null,
       "pub_year": 2026,
-      "isbn13": null,
+      "isbn13": "9781804947173",
+      "in_kindle_unlimited": null,
       "setting": [
         "mythology_retelling"
       ],
@@ -1093,6 +1116,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Hunted across icy seas, Freya flees toward Nordland with Bjorn at her side. To survive the wrath of vengeful gods and rival warlords, she must unlock the blood magic bound within her bones.",
       "evidence_videos": [
         {
@@ -1150,7 +1174,8 @@
       "series_status": null,
       "pages": 400,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9780593641903",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -1267,6 +1292,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Trading her freedom for her wounded brother's life, Arwen Valondale becomes a captive healer in the brutal Onyx Kingdom. Escape requires trusting a fellow prisoner whose sharp wit and hidden motives keep her constantly off-balance.",
       "evidence_videos": [
         {
@@ -1324,7 +1350,8 @@
       "series_status": null,
       "pages": 448,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9780593599839",
+      "in_kindle_unlimited": null,
       "setting": [
         "mythology_retelling"
       ],
@@ -1456,6 +1483,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Trapped in a miserable marriage, Freya dreams of an axe in her husband's back. When her divine shield magic is violently exposed, a ruthless jarl claims her, assigning his fierce son Bjorn to test her lethal potential.",
       "evidence_videos": [
         {
@@ -1513,7 +1541,8 @@
       "series_status": "ongoing",
       "pages": 572,
       "pub_year": 2020,
-      "isbn13": null,
+      "isbn13": "9781952457111",
+      "in_kindle_unlimited": null,
       "setting": [
         "vampires",
         "court_politics"
@@ -1678,6 +1707,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Poppy's entire life was built on lies, and the man who seduced her is actually Casteel Da'Neer, Prince of Atlantia. Bound to accompany him home, she refuses to surrender despite their blazing clash of wills.",
       "evidence_videos": [
         {
@@ -1751,7 +1781,8 @@
       "series_status": "complete",
       "pages": null,
       "pub_year": 2021,
-      "isbn13": null,
+      "isbn13": "9781952457487",
+      "in_kindle_unlimited": null,
       "setting": [
         "vampires",
         "court_politics"
@@ -1898,6 +1929,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Chosen from birth to become consort to the Primal of Death, Seraphina has been quietly trained as an assassin to end his life. But a chance encounter with the arrogant god Ash throws her mission into turmoil.",
       "evidence_videos": [
         {
@@ -1947,7 +1979,8 @@
       "series_status": null,
       "pages": 325,
       "pub_year": 2015,
-      "isbn13": null,
+      "isbn13": "9781447284116",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert",
         "retelling"
@@ -1973,6 +2006,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "When a monstrous king arrives demanding a bride, a fierce village girl takes her sister's place, expecting a swift execution. In his desert palace, she spins ancient stories and awakens quiet magic to survive each dawn.",
       "evidence_videos": [
         {
@@ -2006,7 +2040,8 @@
       "series_status": null,
       "pages": 379,
       "pub_year": 2019,
-      "isbn13": null,
+      "isbn13": "9780991132393",
+      "in_kindle_unlimited": null,
       "setting": [
         "mythology_retelling",
         "urban_fantasy"
@@ -2096,6 +2131,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Disguised as a mortal journalist in New Athens, Persephone hides the fact that plants wither beneath her hands. When she loses an impossible bet to Hades in his glamorous underworld nightclub, she is forced into a six-month contract.",
       "evidence_videos": [
         {
@@ -2143,6 +2179,84 @@
       "canonical_url": "https://romantasyguide.com/books/a-touch-of-darkness/"
     },
     {
+      "slug": "a-touch-of-ruin",
+      "title": "A Touch of Ruin",
+      "author": "Scarlett St. Clair",
+      "tier": "B",
+      "series": "Hades x Persephone",
+      "series_slug": null,
+      "series_position": null,
+      "series_status": null,
+      "pages": 418,
+      "pub_year": 2020,
+      "isbn13": "9781728258461",
+      "in_kindle_unlimited": null,
+      "setting": [
+        "mythology_retelling",
+        "urban_fantasy"
+      ],
+      "spice": null,
+      "ending": null,
+      "tropes": [
+        {
+          "value": "hidden_identity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "zGU1B7cc-MY",
+              "t_sec": 81,
+              "quote": "She conceals her divine identity as the goddess of spring and feels unnerved by crowds that recognize her."
+            }
+          ]
+        },
+        {
+          "value": "morally_grey_hero",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "0UP3FZvKhSY",
+              "t_sec": 121,
+              "quote": "hades is the winners he doesn't play fair so one night um persephone's friend drags her to the club"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "self_harm_suicide",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "zGU1B7cc-MY",
+              "t_sec": 297,
+              "quote": "Heartbreak follows when Pphanie learns of Lex's suicide. Though Lex's soul will come to the underworld, her memories of friendship are erased."
+            }
+          ]
+        }
+      ],
+      "summary": "Journalism student Persephone struggles with her public relationship with Hades while hiding her identity as the Goddess of Spring. When a tragic accident strikes her best friend, she must strike dangerous bargains with the gods of New Athens.",
+      "evidence_videos": [
+        {
+          "video_id": "0UP3FZvKhSY",
+          "title": "A Touch of Darkness & A Touch of Ruin BOOK REVIEW - Spoiler Free",
+          "channel": "Wanted Royalty",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0UP3FZvKhSY",
+          "views": 3709
+        },
+        {
+          "video_id": "zGU1B7cc-MY",
+          "title": "Plot summary, “A Touch of Ruin” by Scarlett St. Clair in 5 Minutes - Book Review",
+          "channel": "Сliff Notes",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zGU1B7cc-MY",
+          "views": 73
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/a-touch-of-ruin/"
+    },
+    {
       "slug": "alchemised",
       "title": "Alchemised",
       "author": "SenLinYu",
@@ -2153,7 +2267,8 @@
       "series_status": null,
       "pages": 976,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9780241714348",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "war_college"
@@ -2292,6 +2407,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Awakening in chains on a grim estate, Helena Marino remembers almost nothing of the rebellion she once served. Her captor, a cold necromancer called the High Reeve, demands the secrets locked inside her mind before her memories vanish.",
       "evidence_videos": [
         {
@@ -2300,7 +2416,7 @@
           "channel": "Laura",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=jsU3vo58v1w",
-          "views": 36673
+          "views": 36677
         },
         {
           "video_id": "tplzIhwpwaU",
@@ -2308,7 +2424,7 @@
           "channel": "Zac's (mostly) Fantasy & Sci-Fi",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=tplzIhwpwaU",
-          "views": 13613
+          "views": 13616
         },
         {
           "video_id": "A3bPyRISQAU",
@@ -2349,7 +2465,8 @@
       "series_status": "ongoing",
       "pages": 397,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9780008625757",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "court_politics",
@@ -2425,6 +2542,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Crowned as the long-hidden jinn queen, Alizeh must choose between King Cyrus and his promised royal marriage, or Prince Kamran, who marches across the empire bent on bloody revenge.",
       "evidence_videos": [
         {
@@ -2466,7 +2584,8 @@
       "series_status": "complete",
       "pages": 624,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781911746287",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "fae"
@@ -2613,6 +2732,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Banished beyond the bone archway into the Eating Woods, Maevyth Bronwick expects death among the mists. Instead, she collides with Zevander Rydainn, a ruthless royal assassin bound by a curse to her own blood.",
       "evidence_videos": [
         {
@@ -2662,7 +2782,8 @@
       "series_status": "ongoing",
       "pages": 416,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9781420519723",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -2714,6 +2835,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Freshly promoted to apprentice, sunny Evie Sage must keep her boss's chaotic manor running while Rennedawn's magic fractures around them. Tracking a castle saboteur proves tricky when she cannot stop staring at the grumpy Villain.",
       "evidence_videos": [
         {
@@ -2771,7 +2893,8 @@
       "series_status": "ongoing",
       "pages": 352,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781649375803",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -2884,6 +3007,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Facing eviction and her family's mounting medical bills, sunny Evie Sage accepts an office job with Rennedawn's most infamous Villain. Her daily duties quickly include juggling severed heads, finding a manor traitor, and ignoring feelings for her brooding boss.",
       "evidence_videos": [
         {
@@ -2931,6 +3055,142 @@
       "canonical_url": "https://romantasyguide.com/books/assistant-to-the-villain/"
     },
     {
+      "slug": "blood-and-steel",
+      "title": "Blood & Steel",
+      "author": "Helen Scheuerer",
+      "tier": "A",
+      "series": "The Legends of Thezmarr",
+      "series_slug": "the-legends-of-thezmarr",
+      "series_position": 1,
+      "series_status": null,
+      "pages": 548,
+      "pub_year": 2023,
+      "isbn13": "9781922903037",
+      "in_kindle_unlimited": true,
+      "setting": [
+        "trials",
+        "war_college"
+      ],
+      "spice": {
+        "value": 2,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "pf2dey6_uxA",
+            "t_sec": 140,
+            "quote": "spice rating on this one is a two it is not very spicy it's a slowish burn but there is a little a little sprinkle in there"
+          },
+          {
+            "source": "video",
+            "video_id": "n9pnJTXybu4",
+            "t_sec": 678,
+            "quote": "I could have used a little bit more of like the plot line the World building as opposed to like the romance and like the smut aspect"
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "n9pnJTXybu4",
+            "t_sec": 959,
+            "quote": "at the end of book three you're kind of left on like this Cliffhanger"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "academy",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "pf2dey6_uxA",
+              "t_sec": 75,
+              "quote": "she decides that she wants to petition the king to have a right to join the training academy to become a warrior"
+            }
+          ]
+        },
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "n9pnJTXybu4",
+              "t_sec": 173,
+              "quote": "we have some tropes in this we have like an enemies to lovers Trope"
+            }
+          ]
+        },
+        {
+          "value": "deadly_trials",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "n9pnJTXybu4",
+              "t_sec": 122,
+              "quote": "they go through all these kind of like trials to get there and so she wants to become this"
+            }
+          ]
+        },
+        {
+          "value": "found_family",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "n9pnJTXybu4",
+              "t_sec": 455,
+              "quote": "I also really loved the found family aspect um which again I know it's something that we get a lot"
+            }
+          ]
+        },
+        {
+          "value": "slow_burn",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "pf2dey6_uxA",
+              "t_sec": 140,
+              "quote": "spice rating on this one is a two it is not very spicy it's a slowish burn"
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "n9pnJTXybu4",
+              "t_sec": 304,
+              "quote": "we do get dual povs in the series so I really like that"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [],
+      "summary": "Thea lives under a prophecy that limits her life to twenty-seven years and forbids women from fighting. Determined to make her final years count, she petitions the king to join the elite training academy and become a warrior.",
+      "evidence_videos": [
+        {
+          "video_id": "pf2dey6_uxA",
+          "title": "Blood & Steel by Helen Scheuerer (Legends of Thezmarr Book 1)  - Book Review w/SPOILER SECTION",
+          "channel": "The Fun Size Reader",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pf2dey6_uxA",
+          "views": 3358
+        },
+        {
+          "video_id": "n9pnJTXybu4",
+          "title": "Blood & Steel Review | Legends of Thezmarr | Helen Scheurer Series",
+          "channel": "Read With Me, Sis",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=n9pnJTXybu4",
+          "views": 587
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/blood-and-steel/"
+    },
+    {
       "slug": "bride",
       "title": "Bride",
       "author": "Ali Hazelwood",
@@ -2941,7 +3201,8 @@
       "series_status": null,
       "pages": 399,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9780593641033",
+      "in_kindle_unlimited": null,
       "setting": [
         "vampires",
         "urban_fantasy"
@@ -3066,6 +3327,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Vampire outcast Misery Lark accepts a political marriage to Lowe Moreland, the fierce werewolf alpha, solely to investigate her best friend's disappearance. Living surrounded by natural enemies becomes even harder once her fake husband shows unexpected warmth.",
       "evidence_videos": [
         {
@@ -3115,7 +3377,8 @@
       "series_status": "ongoing",
       "pages": 672,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781538774229",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae"
       ],
@@ -3222,6 +3485,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Newly crowned queen of the Blood Court, Saeris Fane buckles under palace politics and fading strength. While Kingfisher rides into enemy territory to rescue her captive brother, she must defend her throne from deadly courtiers.",
       "evidence_videos": [
         {
@@ -3282,12 +3546,13 @@
       "author": "Penn Cole",
       "tier": "B",
       "series": "Kindred's Curse",
-      "series_slug": null,
-      "series_position": null,
-      "series_status": null,
+      "series_slug": "kindred-s-curse",
+      "series_position": 4,
+      "series_status": "complete",
       "pages": 869,
       "pub_year": 2026,
-      "isbn13": null,
+      "isbn13": "9781668200223",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -3364,6 +3629,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Emarion is fracturing as mortal armies march north and rebel factions rise in the south. In Lumnos, Diem Bellator joins forces with Prince Luther, wielding forgotten powers to unite mortal and Descended before a tyrant god destroys them both.",
       "evidence_videos": [
         {
@@ -3406,6 +3672,7 @@
       "pages": 241,
       "pub_year": 2023,
       "isbn13": "9798988089315",
+      "in_kindle_unlimited": true,
       "setting": [
         "persian_silk_road",
         "court_politics"
@@ -3459,6 +3726,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Warrior princess Saira flees Isfahan disguised as rebel healer Rasha and tends a wounded enemy prince, Shamshir of Azure. Pulling both kingdoms back from invasion means rallying Shamshir to her side while keeping her royal blood hidden.",
       "evidence_videos": [],
       "indie_spotlight": true,
@@ -3476,7 +3744,8 @@
       "series_status": null,
       "pages": null,
       "pub_year": 2026,
-      "isbn13": null,
+      "isbn13": "9781955871143",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic"
       ],
@@ -3564,6 +3833,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "A dirt-poor gravedigger strikes a grim bargain to save her dying brother: infiltrate the festering palace, seduce the rotting King Kael, and willingly surrender her own life to break the kingdom's curse.",
       "evidence_videos": [
         {
@@ -3572,7 +3842,7 @@
           "channel": "Reads with Rachel",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=-IJu0vTRPuA",
-          "views": 56207
+          "views": 56300
         },
         {
           "video_id": "Bi_TftPsNdw",
@@ -3588,7 +3858,7 @@
           "channel": "Tamara Gov",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=E4yZnrkEk-A",
-          "views": 1087
+          "views": 1091
         },
         {
           "video_id": "32FoLtnBvfk",
@@ -3596,7 +3866,7 @@
           "channel": "Aika's Library",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=32FoLtnBvfk",
-          "views": 617
+          "views": 622
         },
         {
           "video_id": "tt_7663903947790241054",
@@ -3629,7 +3899,8 @@
       "series_status": "complete",
       "pages": 448,
       "pub_year": 2013,
-      "isbn13": null,
+      "isbn13": "9781408834947",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics",
         "assassins"
@@ -3742,6 +4013,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Eighteen-year-old Celaena Sardothien serves as the king's champion in Rifthold, secretly faking her targets' deaths while hunting strange symbols inside the castle glass. When a devastating betrayal strikes close to home, her fragile charade turns into a thirst for vengeance.",
       "evidence_videos": [
         {
@@ -3784,6 +4056,7 @@
       "pages": 546,
       "pub_year": 2025,
       "isbn13": null,
+      "in_kindle_unlimited": null,
       "setting": [],
       "spice": null,
       "ending": {
@@ -3925,6 +4198,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "A botched hit in New Found Haven forces an assassin into a mandated political marriage with her intended target, the presidential heir. Living inside his glittering high-rise penthouse, she must play the devoted bride to the man she was hired to execute.",
       "evidence_videos": [
         {
@@ -3974,7 +4248,8 @@
       "series_status": "complete",
       "pages": 518,
       "pub_year": 2020,
-      "isbn13": null,
+      "isbn13": "9780998461939",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -4113,6 +4388,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Escaping brutal enslavement, Tisaanah arrives at the Order of Wielders determined to purchase her dearest friend's freedom. Earning that power requires winning over Maxantarius, a cynical, reclusive warrior who hates the very institution that trained him.",
       "evidence_videos": [
         {
@@ -4178,7 +4454,8 @@
       "series_status": null,
       "pages": 408,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781250323798",
+      "in_kindle_unlimited": null,
       "setting": [
         "mythology_retelling"
       ],
@@ -4272,6 +4549,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Rival reporters Iris Winnow and Roman Kitt battle for the top columnist job while gods wage war outside. When Iris types letters on an enchanted machine, she has no idea her anonymous pen pal is her infuriating office rival.",
       "evidence_videos": [
         {
@@ -4319,6 +4597,167 @@
       "canonical_url": "https://romantasyguide.com/books/divine-rivals/"
     },
     {
+      "slug": "emily-wilde-s-encyclopaedia-of-faeries",
+      "title": "Emily Wilde's Encyclopaedia of Faeries",
+      "author": "Heather Fawcett",
+      "tier": "A",
+      "series": "Emily Wilde",
+      "series_slug": "emily-wilde",
+      "series_position": 1,
+      "series_status": "ongoing",
+      "pages": 325,
+      "pub_year": 2023,
+      "isbn13": "9780356519128",
+      "in_kindle_unlimited": null,
+      "setting": [
+        "fae"
+      ],
+      "spice": {
+        "value": 0,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "4-v0tSzxhN0",
+            "t_sec": 239,
+            "quote": "As far as content, there is no smut. There is a male character who takes some female characters back home with him, but it doesn't show anything"
+          },
+          {
+            "source": "video",
+            "video_id": "3Yeo-oCpyj8",
+            "t_sec": 526,
+            "quote": "She does think about kissing him and in that scene she is thinking she wants to do it to see if she'll like it"
+          }
+        ]
+      },
+      "ending": {
+        "value": "soft_ending",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "q8tV5AWT4MU",
+            "t_sec": 195,
+            "quote": "it ends on like a happy for now so it does wrap up it's not like a cliffhanger ending but it is an ending where you know that there's going to be a continuation"
+          },
+          {
+            "source": "video",
+            "video_id": "1MWyLhB1GHA",
+            "t_sec": 397,
+            "quote": "This is a book that feels very self-contained with enough threads that can continue on to the next book that will still make you want to pick up the second book"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "rivals_to_lovers",
+          "citations": [
+            {
+              "source": "blurb",
+              "quote": "her dashing and insufferably handsome academic rival Wendell Bambleby, who manages to charm the townsfolk, get in the middle of Emily's research, and utterly confound and frustrate her."
+            }
+          ]
+        },
+        {
+          "value": "forced_proximity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "1MWyLhB1GHA",
+              "t_sec": 102,
+              "quote": "some things start to happen in this town that require both her and Wendell to intervene."
+            },
+            {
+              "source": "video",
+              "video_id": "3Yeo-oCpyj8",
+              "t_sec": 392,
+              "quote": "they are um begrudgingly working together he kind of uh inserts himself into her field research for his own gains"
+            }
+          ]
+        },
+        {
+          "value": "slow_burn",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4-v0tSzxhN0",
+              "t_sec": 264,
+              "quote": "Super light on the romance, but good friendship stuff going on."
+            },
+            {
+              "source": "video",
+              "video_id": "3Yeo-oCpyj8",
+              "t_sec": 428,
+              "quote": "the way that the relationship developed was not like by the Numbers thing he feels very um he feels like a typical romance character"
+            }
+          ]
+        },
+        {
+          "value": "hidden_identity",
+          "citations": [
+            {
+              "source": "blurb",
+              "quote": "Who is Wendell Bambleby, and what does he really want? To find the answer, she'll have to unlock the greatest mystery of all--her own heart."
+            },
+            {
+              "source": "video",
+              "video_id": "4-v0tSzxhN0",
+              "t_sec": 157,
+              "quote": "She's also not sure that he's being completely honest about who he really is. So, she's kind of suspicious of him for multiple reasons"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4-v0tSzxhN0",
+              "t_sec": 252,
+              "quote": "There is a little blood, couple of graphic scenes, um and a couple of little creepy scenes."
+            }
+          ]
+        }
+      ],
+      "summary": "Cambridge professor Emily Wilde travels to a remote Nordic village to research elusive faeries for her encyclopaedia. When her insufferable academic rival Wendell Bambleby arrives, Emily must manage difficult townsfolk and dangerous folklore while questioning Wendell's true identity.",
+      "evidence_videos": [
+        {
+          "video_id": "4-v0tSzxhN0",
+          "title": "Emily Wilde's Encyclopaedia of Faeries Review. Cozy and enjoyable.",
+          "channel": "Tiffany Russell",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4-v0tSzxhN0",
+          "views": 5093
+        },
+        {
+          "video_id": "q8tV5AWT4MU",
+          "title": "January Book Releases: Reviewing Emily Wilde's Encyclopaedia of Faeries & The Daughters of Izdihar",
+          "channel": "Abby Salter",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=q8tV5AWT4MU",
+          "views": 2733
+        },
+        {
+          "video_id": "1MWyLhB1GHA",
+          "title": "Emily Wilde's Encyclopaedia of Faeries by Heather Fawcett | Book Review",
+          "channel": "rincey reads",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1MWyLhB1GHA",
+          "views": 2561
+        },
+        {
+          "video_id": "3Yeo-oCpyj8",
+          "title": "I Love Everything People Hate About Emily Wilde's Encyclopaedia of Faeries",
+          "channel": "Traben's Tomes",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3Yeo-oCpyj8",
+          "views": 2108
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/emily-wilde-s-encyclopaedia-of-faeries/"
+    },
+    {
       "slug": "enchantra",
       "title": "Enchantra",
       "author": "Kaylie Smith",
@@ -4329,7 +4768,8 @@
       "series_status": "ongoing",
       "pages": 448,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781538770801",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "trials"
@@ -4451,6 +4891,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Seeking answers about her mother's death, Genevieve Grimm enters Enchantra, a cursed Italian palace frozen in time. When she is trapped inside its deadly maze of trials, she and the hostile Rowin Silver stage a fake marriage to appease the sinister spectators.",
       "evidence_videos": [
         {
@@ -4508,7 +4949,8 @@
       "series_status": "complete",
       "pages": 560,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781665955461",
+      "in_kindle_unlimited": null,
       "setting": [
         "trials",
         "court_politics"
@@ -4663,6 +5105,42 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "tt_7492173102395313450",
+              "t_sec": 15,
+              "quote": "I did not expect to be sobbing for 500 pages straight. This. This book. This book had me spiraling, sobbing, pacing, rereading entire chapters in pure disbelief."
+            },
+            {
+              "source": "video",
+              "video_id": "6_O1EvTVXkg",
+              "t_sec": 1104,
+              "quote": "I can't believe Kit died. I mean, I had a hunch that he was going to die, but like the way he died, the fact that Kai was the one to stab him is crazy."
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "kpgEHuLgeNw",
+              "t_sec": 1119,
+              "quote": "Peyton presses Blair's face to the fire until she dies. Peyton suffers from burn marks and inhaled a lot of smoke, but she is soon healed by the palace healer."
+            },
+            {
+              "source": "video",
+              "video_id": "kpgEHuLgeNw",
+              "t_sec": 1523,
+              "quote": "Kai accidentally kills Kit by skewering him with the poker. Kai is devastated and tells Kit that he was supposed to dodge. He asks Kit, \"Why didn't you dodge?\""
+            }
+          ]
+        }
+      ],
       "summary": "Returned to the Kingdom of Ilya under a forced betrothal, Paedyn Gray faces impossible choices between survival, revolution, and her agonizing ties to Prince Kai Azer as the kingdom fractures around them.",
       "evidence_videos": [
         {
@@ -4726,6 +5204,277 @@
       "canonical_url": "https://romantasyguide.com/books/fearless/"
     },
     {
+      "slug": "feathers-so-vicious",
+      "title": "Feathers So Vicious",
+      "author": "Liv Zander",
+      "tier": "A",
+      "series": "Court of Ravens",
+      "series_slug": "court-of-ravens",
+      "series_position": 1,
+      "series_status": null,
+      "pages": 412,
+      "pub_year": 2023,
+      "isbn13": "9781955871082",
+      "in_kindle_unlimited": true,
+      "setting": [
+        "gothic",
+        "court_politics"
+      ],
+      "spice": {
+        "value": 5,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "KLt4QFmcbzs",
+            "t_sec": 983,
+            "quote": "The spice was [ __ ] five out of five guys. First of all, it's not for beg beginners. As I've already said, this was spicy. It was very graphic."
+          },
+          {
+            "source": "video",
+            "video_id": "PqCSxZLl5Qk",
+            "t_sec": 1943,
+            "quote": "This book had a lot of sex, which is why a lot like a lot. But at the same time, I feel like the sex urged the plot further."
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "pz1zHG-A7cM",
+            "t_sec": 186,
+            "quote": "It does end on a crazy cliffhanger. This book is part of a completed duogy, and I am excited to read the next one."
+          },
+          {
+            "source": "video",
+            "video_id": "4qIo5kaKaxU",
+            "t_sec": 902,
+            "quote": "The story, as you now know, ends on a breathtaking cliffhanger, and the journey is far from over."
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 14,
+              "quote": "hate is a love language and salvation is found in the arms of your sworn enemy."
+            },
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 801,
+              "quote": "It's for anyone who loves a true highstakes enemies to lovers arc, one that feels earned, dangerous, and utterly consuming."
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 98,
+              "quote": "I love the multiple POV. Like that's like probably one of my favorite things now is like, okay, I can get it from her perspective and then his."
+            },
+            {
+              "source": "video",
+              "video_id": "KLt4QFmcbzs",
+              "t_sec": 920,
+              "quote": "I love the POV switches. We get Galantia, we get Sabian, we get Malier."
+            }
+          ]
+        },
+        {
+          "value": "morally_grey_hero",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "xhf5JwR_E6Y",
+              "t_sec": 55,
+              "quote": "if you're into stories with morally great characters twists you didn't see coming and plenty of chemistry this one's for you"
+            },
+            {
+              "source": "video",
+              "video_id": "KLt4QFmcbzs",
+              "t_sec": 2194,
+              "quote": "Malier as he is morally dark gray. Like he is morally black."
+            }
+          ]
+        },
+        {
+          "value": "captor_captive",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 287,
+              "quote": "She is dragged to the Raven stronghold, Deep Marsh Castle, a captive of the man her people have reviled for years."
+            }
+          ]
+        },
+        {
+          "value": "fated_mates",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "PqCSxZLl5Qk",
+              "t_sec": 325,
+              "quote": "I'm predicting in the second book that they find out that they're uh faded mates or whatever. I can't this book calls them, but essentially faded mates."
+            }
+          ]
+        },
+        {
+          "value": "love_triangle",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 404,
+              "quote": "Galantia finds herself caught between two powerful ravens, both shaped by the war her family helped perpetuate. One wants to destroy her, the other wants to protect her."
+            },
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 715,
+              "quote": "This is not your typical love triangle. It's a trauma bond triangle."
+            }
+          ]
+        },
+        {
+          "value": "hidden_identity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 681,
+              "quote": "Something inside Galanchia, something that has been dormant her entire life, fractures. The pain, the betrayal, the final annihilation of hope, unlocks a power she never knew she possessed."
+            }
+          ]
+        },
+        {
+          "value": "revenge",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 296,
+              "quote": "Malier, the Raven Prince, is the very embodiment of vengeance. He is the last of the royal house Kisil, the house her father helped destroy."
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "sexual_assault_noncon",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "pz1zHG-A7cM",
+              "t_sec": 95,
+              "quote": "Those crimes include essay and grape, though the humans seem to be the more evil of the two as they carry these crimes out against children."
+            },
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 817,
+              "quote": "The story contains explicit scenes and deals with heavy themes including psychological abuse. Dubious consent extreme violence and deep-seated trauma."
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "KLt4QFmcbzs",
+              "t_sec": 468,
+              "quote": "Graphic violence and gore. Graphic murder. Graphic torture. Graphic assault. Explicit sex scenes. Mention of infant death."
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "4qIo5kaKaxU",
+              "t_sec": 547,
+              "quote": "How he was captured, imprisoned, and horrifically tortured for months in the tidest dungeons. how his family, his parents, and his little sister Nia were killed."
+            }
+          ]
+        },
+        {
+          "value": "dubcon",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "KLt4QFmcbzs",
+              "t_sec": 491,
+              "quote": "kidnapping, captivity, dubcon, forced orgasms, fight play, blood play, death play, voyerism, impact play, bondage, naughty shadows, sharing."
+            }
+          ]
+        }
+      ],
+      "summary": "Sheltered Lady Galantia is snatched from her wedding convoy by Malier, a vengeful raven shifter seeking retribution against her family. Trapped in Deep Marsh Castle, she must endure the Raven Prince's cruelty while finding unexpected solace in his companion, Sabian.",
+      "evidence_videos": [
+        {
+          "video_id": "pz1zHG-A7cM",
+          "title": "Feathers So Vicious Review",
+          "channel": "Nightcap & Book Reviews",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pz1zHG-A7cM",
+          "views": 905
+        },
+        {
+          "video_id": "xhf5JwR_E6Y",
+          "title": "Feathers so Vicious (Court of Ravens Book 1) by Liv Zander,  One Minute Book Review",
+          "channel": "My One Minute Book Reviews",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xhf5JwR_E6Y",
+          "views": 623
+        },
+        {
+          "video_id": "8k0lSy-rNcc",
+          "title": "Episode 3: Book Review | Court of Ravens Duet by Liv Zander (Feathers So Vicious & Shadows So Cruel)",
+          "channel": "Aubree & Dacia",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8k0lSy-rNcc",
+          "views": 503
+        },
+        {
+          "video_id": "KLt4QFmcbzs",
+          "title": "Episode 83: Feathers so Vicious - Book Review {Spoiler Free Beginning!}",
+          "channel": "Damsels After Dark",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=KLt4QFmcbzs",
+          "views": 349
+        },
+        {
+          "video_id": "4qIo5kaKaxU",
+          "title": "Feathers so Vicious: A Dark Fantasy Romance (Court of Ravens Book 1)",
+          "channel": "Sound Summaries",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4qIo5kaKaxU",
+          "views": 1557
+        },
+        {
+          "video_id": "PqCSxZLl5Qk",
+          "title": "Feathers so Vicious | Episode 4",
+          "channel": "Naughty Narratives Book Club",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PqCSxZLl5Qk",
+          "views": 74
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/feathers-so-vicious/"
+    },
+    {
       "slug": "fourth-wing",
       "title": "Fourth Wing",
       "author": "Rebecca Yarros",
@@ -4736,7 +5485,8 @@
       "series_status": "ongoing",
       "pages": 522,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781649374042",
+      "in_kindle_unlimited": null,
       "setting": [
         "dragons",
         "war_college"
@@ -4869,6 +5619,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Fragile twenty-year-old Violet Sorrengail expected a quiet life cataloging books, but her brutal general mother forces her into the lethal dragon riders quadrant at Basgiath War College, where unbonded cadets are incinerated without mercy.",
       "evidence_videos": [
         {
@@ -4910,7 +5661,8 @@
       "series_status": "ongoing",
       "pages": 493,
       "pub_year": 2020,
-      "isbn13": null,
+      "isbn13": "9781951812225",
+      "in_kindle_unlimited": null,
       "setting": [
         "vampires",
         "court_politics"
@@ -5012,6 +5764,30 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "a43WTFQR668",
+              "t_sec": 420,
+              "quote": "there is um abuse in this book so poppy experiences like physical abuse from the duke"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "W2OqYLHg9iM",
+              "t_sec": 579,
+              "quote": "the castle gets attacked and a bunch of people die and it's pretty gruesome"
+            }
+          ]
+        }
+      ],
       "summary": "Veiled, sequestered, and forbidden from touch as the Maiden, Poppy secretly trains to fight the monsters outside the castle walls. Then Hawke Flynn arrives as her personal royal guard, tempting her to defy the gods.",
       "evidence_videos": [
         {
@@ -5053,7 +5829,8 @@
       "series_status": null,
       "pages": 316,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9781405955003",
+      "in_kindle_unlimited": null,
       "setting": [
         "mythology_retelling",
         "court_politics"
@@ -5123,6 +5900,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Plated in pure gold from head to toe, Auren lives confined to an opulent cage in Highbell, trusting King Midas to keep her safe until a harsh winter march forces her into frozen, cutthroat territory.",
       "evidence_videos": [
         {
@@ -5162,17 +5940,699 @@
       "canonical_url": "https://romantasyguide.com/books/gild/"
     },
     {
+      "slug": "gleam",
+      "title": "Gleam",
+      "author": "Raven Kennedy",
+      "tier": "A",
+      "series": "The Plated Prisoner",
+      "series_slug": "the-plated-prisoner",
+      "series_position": 3,
+      "series_status": null,
+      "pages": null,
+      "pub_year": 2021,
+      "isbn13": "9781405955027",
+      "in_kindle_unlimited": true,
+      "setting": [
+        "mythology_retelling",
+        "court_politics"
+      ],
+      "spice": {
+        "value": 3,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "OCQIfH36h0w",
+            "t_sec": 91,
+            "quote": "steam rating I think I settled on um a three at this one arguably could be a two"
+          },
+          {
+            "source": "video",
+            "video_id": "r1hQyGC2XaQ",
+            "t_sec": 1209,
+            "quote": "I gave it a three spice. Would you say that that's pretty accurate? Yeah, for sure."
+          },
+          {
+            "source": "video",
+            "video_id": "Opd2LerId5w",
+            "t_sec": 1987,
+            "quote": "overall I would say a three uh I would say it's like in my personal opinion I also agree that it's a three"
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "QOpdR8uXoUc",
+            "t_sec": 1295,
+            "quote": "that is probably the most traumatic cliffhanger of the three books because in like the one at the end of the first one was that she gold touched the captain"
+          },
+          {
+            "source": "video",
+            "video_id": "Opd2LerId5w",
+            "t_sec": 49,
+            "quote": "don't forget the to pick up the last book the whole series is complete now so yeah grab that one you don't want to be left on no Cliffhanger"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "vguNArhI6aw",
+              "t_sec": 489,
+              "quote": "because it's enemies to lovers I always compare face stories with enemies to lovers to resand and pharah"
+            },
+            {
+              "source": "video",
+              "video_id": "r1hQyGC2XaQ",
+              "t_sec": 1893,
+              "quote": "of course we officially now have enemies to lovers and slowburn come to fluition"
+            }
+          ]
+        },
+        {
+          "value": "slow_burn",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "McN9AWDmS3w",
+              "t_sec": 1561,
+              "quote": "it was such a slow burn and like I I do like slow Burns but this was awesome"
+            },
+            {
+              "source": "video",
+              "video_id": "Opd2LerId5w",
+              "t_sec": 1723,
+              "quote": "I love the slowburn in this I think it's needed I think it's wanted because I think I'd be mad if if she didn't choose herself first"
+            }
+          ]
+        },
+        {
+          "value": "revenge",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "OCQIfH36h0w",
+              "t_sec": 298,
+              "quote": "I just really wanted her to get back at him and she did and it was wonderful"
+            },
+            {
+              "source": "video",
+              "video_id": "r1hQyGC2XaQ",
+              "t_sec": 1904,
+              "quote": "I put fem rage and revenge. So that was my number one because how could it not be in this book?"
+            }
+          ]
+        },
+        {
+          "value": "found_family",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "r1hQyGC2XaQ",
+              "t_sec": 1909,
+              "quote": "I put found family because we are starting to see like with the wrath, you know, with Lou, Ozri, Jud"
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "vguNArhI6aw",
+              "t_sec": 810,
+              "quote": "I think the second book also had multiple povs but I loved finding out more about certain characters"
+            },
+            {
+              "source": "video",
+              "video_id": "Opd2LerId5w",
+              "t_sec": 308,
+              "quote": "you get some more povs in here that you didn't get before um I don't remember who the additional POV is in this one I think it's our our main dude"
+            }
+          ]
+        },
+        {
+          "value": "who_did_this_to_you",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "vguNArhI6aw",
+              "t_sec": 971,
+              "quote": "after Midas hits Aaron and he goes who hurt you I love that Trope I love that Trope so much"
+            }
+          ]
+        },
+        {
+          "value": "rebellion",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "r1hQyGC2XaQ",
+              "t_sec": 2318,
+              "quote": "political conspiracy is huge in this one. Yeah. And rebellion. That's what I put. Political unrest and rebellion."
+            }
+          ]
+        },
+        {
+          "value": "fated_mates",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "OCQIfH36h0w",
+              "t_sec": 192,
+              "quote": "I really like their kind of like faded feel like you you know that she's choosing him but he fell first"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "sexual_assault_noncon",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "QOpdR8uXoUc",
+              "t_sec": 62,
+              "quote": "content one is for sexual assault throughout the entirety of this series i believe"
+            }
+          ]
+        },
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "QOpdR8uXoUc",
+              "t_sec": 674,
+              "quote": "might just exposed himself for being the abuser that he is oren went wild and just started ripping apart her cage"
+            },
+            {
+              "source": "video",
+              "video_id": "Opd2LerId5w",
+              "t_sec": 1742,
+              "quote": "this is a dark dark fantasy romance so like there's a lot of dark undertones there's a lot of triggers in this book a lot of abuse"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "McN9AWDmS3w",
+              "t_sec": 1847,
+              "quote": "he like mutilates her it's so sad like all of her ribbons are gone that's like her identity yep Stripped Away"
+            },
+            {
+              "source": "video",
+              "video_id": "r1hQyGC2XaQ",
+              "t_sec": 1690,
+              "quote": "Midas cuts off her ribbons and keeps her heavily drugged, only releasing her to guild things at the ball"
+            }
+          ]
+        }
+      ],
+      "summary": "Auren struggles to reclaim her autonomy while trapped in King Midas’s fifth kingdom. As political tensions rise and secrets about her gold-touching powers surface, she must decide whether to trust the lethal Commander Rip to escape her gilded cage.",
+      "evidence_videos": [
+        {
+          "video_id": "QOpdR8uXoUc",
+          "title": "Glint & Gleam (Plated Prisoner 2 &3 ) by Raven Kennedy Book Diary // SPOILERS// 2022",
+          "channel": "Becca and The Books",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QOpdR8uXoUc",
+          "views": 5491
+        },
+        {
+          "video_id": "OCQIfH36h0w",
+          "title": "Gleam (Plated Prisoner Book 3) by Raven Kennedy - Book Review w/ SPOILER Section",
+          "channel": "The Fun Size Reader",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OCQIfH36h0w",
+          "views": 1096
+        },
+        {
+          "video_id": "vguNArhI6aw",
+          "title": "Fantasy Romance Reading VLOG | Is The Plated Prisoner Series (Gild, Glint, Gleam) worth the hype?",
+          "channel": "Honest Fiction",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vguNArhI6aw",
+          "views": 4559
+        },
+        {
+          "video_id": "McN9AWDmS3w",
+          "title": "Gleam by Raven Kennedy BOOK TALK + REVIEW | The Plated Prisoner Series | The Literary Lounge Podcast",
+          "channel": "Two Messy Buns",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=McN9AWDmS3w",
+          "views": 402
+        },
+        {
+          "video_id": "r1hQyGC2XaQ",
+          "title": "Ep 99 Gleam by Raven Kennedy Review, Summary, Deep Dive Discussion | Plated Prisoner Book 3",
+          "channel": "Besties and the Books",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=r1hQyGC2XaQ",
+          "views": 230
+        },
+        {
+          "video_id": "Opd2LerId5w",
+          "title": "Episode 45: Gleam, Book Review {Spoiler Free Beginning!}",
+          "channel": "Damsels After Dark",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Opd2LerId5w",
+          "views": 96
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/gleam/"
+    },
+    {
+      "slug": "glint",
+      "title": "Glint",
+      "author": "Raven Kennedy",
+      "tier": "B",
+      "series": "The Plated Prisoner",
+      "series_slug": "the-plated-prisoner",
+      "series_position": 2,
+      "series_status": null,
+      "pages": 374,
+      "pub_year": 2021,
+      "isbn13": "9781405955041",
+      "in_kindle_unlimited": true,
+      "setting": [
+        "mythology_retelling",
+        "court_politics"
+      ],
+      "spice": null,
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "cBCIBr8u-VU",
+            "t_sec": 51,
+            "quote": "she really does just drop you right onli so yeah definitely pick it up if you're reading this series"
+          },
+          {
+            "source": "video",
+            "video_id": "PfYpuifm18Y",
+            "t_sec": 1147,
+            "quote": "And the book ends like that, like, he doesn't take her anywhere yet. She’s kind of in shock."
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "vguNArhI6aw",
+              "t_sec": 489,
+              "quote": "because it's enemies to lovers I always compare face stories with enemies to lovers to resand and pharah"
+            }
+          ]
+        },
+        {
+          "value": "hidden_identity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "tyXLegDk-Dg",
+              "t_sec": 1102,
+              "quote": "Rip and King Rot are one and the same. So freaking good. so freaking good. Oh my god."
+            },
+            {
+              "source": "video",
+              "video_id": "PfYpuifm18Y",
+              "t_sec": 1107,
+              "quote": "actually the captain is the King of Decay, who somehow has the power of metamorphosis. And guys, I had no idea"
+            }
+          ]
+        },
+        {
+          "value": "found_family",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "tyXLegDk-Dg",
+              "t_sec": 1290,
+              "quote": "found family because we're going there and I love Lou. I love Ozri. I freaking love is it Jud?"
+            },
+            {
+              "source": "video",
+              "video_id": "cBCIBr8u-VU",
+              "t_sec": 1156,
+              "quote": "it's fun to have the like extra friends that come along and these are a great cast characters"
+            }
+          ]
+        },
+        {
+          "value": "slow_burn",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "cBCIBr8u-VU",
+              "t_sec": 878,
+              "quote": "this is where that tension that push and pull if you like that Slow Burn that's where this is"
+            },
+            {
+              "source": "video",
+              "video_id": "QOpdR8uXoUc",
+              "t_sec": 512,
+              "quote": "it's a slow burn like it's taken a while to get somewhere which does make sense based on oren's attitude"
+            }
+          ]
+        },
+        {
+          "value": "captor_captive",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "cBCIBr8u-VU",
+              "t_sec": 825,
+              "quote": "she's noticing that she's being held captive by the fourth right now but who truly is her captor"
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "PfYpuifm18Y",
+              "t_sec": 249,
+              "quote": "In this second book, there's something I found really cool, which is that we get the queen's perspective"
+            }
+          ]
+        },
+        {
+          "value": "retelling",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "QOpdR8uXoUc",
+              "t_sec": 34,
+              "quote": "the platy prisoner series is a king midas retelling and in guild we are following a young woman called oren"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "sexual_assault_noncon",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "QOpdR8uXoUc",
+              "t_sec": 62,
+              "quote": "content one is for sexual assault throughout the entirety of this series i believe but she had a terrible upbringing"
+            }
+          ]
+        },
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "tyXLegDk-Dg",
+              "t_sec": 2199,
+              "quote": "it's like that sickening feeling when she realizes that she was never in the cage for her own safety."
+            }
+          ]
+        }
+      ],
+      "summary": "Auren is taken prisoner by the Fourth Kingdom’s army and forced to travel toward Ranhold Castle. While Commander Rip challenges her loyalty to King Midas, Auren must decide if her golden cage was ever truly for her protection.",
+      "evidence_videos": [
+        {
+          "video_id": "QOpdR8uXoUc",
+          "title": "Glint & Gleam (Plated Prisoner 2 &3 ) by Raven Kennedy Book Diary // SPOILERS// 2022",
+          "channel": "Becca and The Books",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QOpdR8uXoUc",
+          "views": 5491
+        },
+        {
+          "video_id": "71TXIrkxnA0",
+          "title": "Glint by Raven Kennedy (Gilded Prisoner Book 2) - Book Review w/SPOILER Section",
+          "channel": "The Fun Size Reader",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=71TXIrkxnA0",
+          "views": 940
+        },
+        {
+          "video_id": "vguNArhI6aw",
+          "title": "Fantasy Romance Reading VLOG | Is The Plated Prisoner Series (Gild, Glint, Gleam) worth the hype?",
+          "channel": "Honest Fiction",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vguNArhI6aw",
+          "views": 4559
+        },
+        {
+          "video_id": "PfYpuifm18Y",
+          "title": "GLINT | RAVEN KENNEDY",
+          "channel": "Books Fran ",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PfYpuifm18Y",
+          "views": 1204
+        },
+        {
+          "video_id": "tyXLegDk-Dg",
+          "title": "Ep 97 Glint by Raven Kennedy Review, Summary, Deep Dive Discussion | Plated Prisoner Book 2",
+          "channel": "Besties and the Books",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tyXLegDk-Dg",
+          "views": 244
+        },
+        {
+          "video_id": "cBCIBr8u-VU",
+          "title": "Episode 44: Glint, Book Review {Spoiler Free Beginning!}",
+          "channel": "Damsels After Dark",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cBCIBr8u-VU",
+          "views": 156
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/glint/"
+    },
+    {
+      "slug": "glow",
+      "title": "Glow",
+      "author": "Raven Kennedy",
+      "tier": "B",
+      "series": "The Plated Prisoner",
+      "series_slug": "the-plated-prisoner",
+      "series_position": 4,
+      "series_status": null,
+      "pages": 703,
+      "pub_year": 2022,
+      "isbn13": "9781737633846",
+      "in_kindle_unlimited": null,
+      "setting": [
+        "mythology_retelling",
+        "court_politics"
+      ],
+      "spice": {
+        "value": 3,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "DCzwly-SKBU",
+            "t_sec": 1142,
+            "quote": "I rated this a three spice. Um, I, you know, I feel like it almost it could it almost could have been a four almost if there would have been a little bit more frequency"
+          },
+          {
+            "source": "video",
+            "video_id": "hRKe8PfSsCU",
+            "t_sec": 613,
+            "quote": "there is a lot of spicings in this book and a lot of them like grossed me out like why there was just too much some of them yeah like two dirty"
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "hRKe8PfSsCU",
+            "t_sec": 2235,
+            "quote": "the book ended with like the rip being gone like how the hell are they gonna find each other the bridge isn't there the ribs aren't there"
+          },
+          {
+            "source": "video",
+            "video_id": "DCzwly-SKBU",
+            "t_sec": 961,
+            "quote": "Get get ready for a cliffhanger, guys. Straight up. A big one. I know. We had to take We had to take a break for book club book."
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "found_family",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "DCzwly-SKBU",
+              "t_sec": 1745,
+              "quote": "we're gonna stick with found family because it's just growing and we're getting to know these people better and I love every one of them so much."
+            },
+            {
+              "source": "video",
+              "video_id": "DCzwly-SKBU",
+              "t_sec": 1826,
+              "quote": "officially for me, I think this is the first time I'm mentioning found family because it is solidified. I think we're all, not all of us, but some of us are kind of skeptical of everybody"
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "hRKe8PfSsCU",
+              "t_sec": 2438,
+              "quote": "we were getting like Slade's point of view in this book too right I don't love jumping points of view really I I get to take that back I do like it sometimes"
+            },
+            {
+              "source": "video",
+              "video_id": "5HrwrPf7d6s",
+              "t_sec": 86,
+              "quote": "we mostly get his point of view because like Oren is knocked out because of power depletion and stuff like that"
+            }
+          ]
+        },
+        {
+          "value": "court_intrigue",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "hRKe8PfSsCU",
+              "t_sec": 686,
+              "quote": "Queen Kayla is cooking up like a rumor basically because I think she does believe that Oren like steals people's magic like she doesn't think that she had it all along"
+            },
+            {
+              "source": "video",
+              "video_id": "O5Np8X_dbq8",
+              "t_sec": 770,
+              "quote": "none of this political maneuvering or these other kings or anything like that's gonna matter I feel like we wasted a lot of time in the second kingdom"
+            }
+          ]
+        },
+        {
+          "value": "forbidden_love",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "hRKe8PfSsCU",
+              "t_sec": 782,
+              "quote": "his mom was actually like cheating on his dad like behind his back and yeah with one of the servants yeah and Riot is actually like Slade's half-brother"
+            }
+          ]
+        },
+        {
+          "value": "wounded_hero",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "O5Np8X_dbq8",
+              "t_sec": 532,
+              "quote": "we did give oren a long time to process and to heal and to come to terms with what happened to her and what she was going to do going forward"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "hRKe8PfSsCU",
+              "t_sec": 764,
+              "quote": "we learned that his dad was like abusive to his mom um I would say to all of them yeah to the to the kids him and his brother Riot too"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "DCzwly-SKBU",
+              "t_sec": 1513,
+              "quote": "she is subdued and tortured by the religious cult leader of the Gathering of Temperance and the Queen of Second Kingdom, Isol Marowin. then taken to stand trial in a cage"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "hRKe8PfSsCU",
+              "t_sec": 1130,
+              "quote": "she like gilded the entire town and like killed everyone because she was like just so upset right that she's like kind of lost control yeah just wiped out like an entire City"
+            }
+          ]
+        }
+      ],
+      "summary": "Auren struggles to master her volatile gold-touch powers while recovering in a hidden village. As Queen Kyla spreads lies to turn the kingdoms against her, Slade must decide how much he will sacrifice to protect Auren from a royal trial.",
+      "evidence_videos": [
+        {
+          "video_id": "hRKe8PfSsCU",
+          "title": "Glow by Raven Kennedy BOOK TALK + REVIEW | The Plated Prisoner Series | The Literary Lounge",
+          "channel": "Two Messy Buns",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hRKe8PfSsCU",
+          "views": 761
+        },
+        {
+          "video_id": "O5Np8X_dbq8",
+          "title": "Glow Vlog & Review  Does it Match the Rest of the Plated Prisoners Series?!",
+          "channel": "Jessica Donegan",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=O5Np8X_dbq8",
+          "views": 609
+        },
+        {
+          "video_id": "5HrwrPf7d6s",
+          "title": "GLOW - Spoiler Bookish Review - Part 1",
+          "channel": "Bianca Sarbu",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5HrwrPf7d6s",
+          "views": 507
+        },
+        {
+          "video_id": "DCzwly-SKBU",
+          "title": "Ep 101 Glow by Raven Kennedy Review, Summary, Deep Dive Discussion | Plated Prisoner Book 4",
+          "channel": "Besties and the Books",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DCzwly-SKBU",
+          "views": 348
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/glow/"
+    },
+    {
       "slug": "heartless-hunter",
       "title": "Heartless Hunter",
       "author": "Kristen Ciccarelli",
       "tier": "B",
       "series": "The Crimson Moth",
-      "series_slug": null,
-      "series_position": null,
-      "series_status": null,
+      "series_slug": "the-crimson-moth",
+      "series_position": 1,
+      "series_status": "ongoing",
       "pages": 410,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9780008650568",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "court_politics"
@@ -5318,6 +6778,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "By day, Rune Winters poses as a shallow socialite; by night, she rescues witches as the masked Crimson Moth. When she targets ruthless witch hunter Gideon Sharpe for military secrets, he plays along to trap her.",
       "evidence_videos": [
         {
@@ -5391,39 +6852,94 @@
       "series_status": "complete",
       "pages": 576,
       "pub_year": 2014,
-      "isbn13": null,
+      "isbn13": "9781484462645",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
       ],
-      "spice": null,
-      "ending": null,
+      "spice": {
+        "value": 0,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "Y9zWATZMzVw",
+            "t_sec": 102,
+            "quote": "this book didn't Focus so heavily on romance like the past books did and instead just focused on the characters growing"
+          },
+          {
+            "source": "video",
+            "video_id": "Kynz9qrUzDE",
+            "t_sec": 754,
+            "quote": "I'm liking the interaction that we're having that has like no sexuality or like sexual undertones from the beginning"
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "Y9zWATZMzVw",
+            "t_sec": 401,
+            "quote": "I'm really worried about Dorian right now going into the fourth book like I'm concerned for his safety"
+          },
+          {
+            "source": "video",
+            "video_id": "Kynz9qrUzDE",
+            "t_sec": 1187,
+            "quote": "puts a collar on him that's made out of i think the same stuff that the word keys are made out of some sort of like obsidian and now unfortunately dorian is going to be under the thrall of the king"
+          }
+        ]
+      },
       "tropes": [
         {
-          "value": "assassin",
-          "citations": [
-            {
-              "source": "video",
-              "video_id": "R1Us5YKAb-E",
-              "t_sec": 220,
-              "quote": "now she's the king's Champion which essentially means she's like his personal assassin"
-            },
-            {
-              "source": "video",
-              "video_id": "ouLZAi4ZM0A",
-              "t_sec": 34,
-              "quote": "where the King has sent her to assassinate the royal family but being Selena"
-            }
-          ]
-        },
-        {
-          "value": "who_did_this_to_you",
+          "value": "chosen_one",
           "citations": [
             {
               "source": "video",
               "video_id": "x1i4kNT43d8",
-              "t_sec": 1888,
-              "quote": "he whips out the who did this to you I wish I was joking I wish I was but I'm not"
+              "t_sec": 522,
+              "quote": "Selena has a rare gift and her gift is that she can like summon and control fire"
+            }
+          ]
+        },
+        {
+          "value": "deadly_trials",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "x1i4kNT43d8",
+              "t_sec": 951,
+              "quote": "the sheer plunge between the two mountain peaks the final test for a rider and the mount"
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Y9zWATZMzVw",
+              "t_sec": 161,
+              "quote": "it's just switches between characters so I think that'll be the easiest cuz there's kind of diverging story lines"
+            },
+            {
+              "source": "video",
+              "video_id": "Kynz9qrUzDE",
+              "t_sec": 515,
+              "quote": "these switches in pov i think is fascinating i don't feel like the pov switches weren't that great in the last book"
+            }
+          ]
+        },
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Kynz9qrUzDE",
+              "t_sec": 720,
+              "quote": "I think there is something to be said for a true like not even enemies to lovers but like uh i think you're a piece of [ __ ] to lovers story"
             }
           ]
         },
@@ -5434,58 +6950,89 @@
               "source": "video",
               "video_id": "x1i4kNT43d8",
               "t_sec": 728,
-              "quote": "The Fay had mates an unbreakable Bond deeper than marriage that lasted Beyond Death keep that in mind"
-            },
-            {
-              "source": "video",
-              "video_id": "yRCCFlvBeu8",
-              "t_sec": 694,
-              "quote": "remember when she was talking about mates and Rowan was talking about how he could never hurt his mate and Selena was like"
+              "quote": "the Fay had mates an unbreakable Bond deeper than marriage that lasted Beyond Death"
             }
           ]
         },
         {
-          "value": "hidden_identity",
+          "value": "found_family",
           "citations": [
             {
               "source": "video",
-              "video_id": "ouLZAi4ZM0A",
-              "t_sec": 108,
-              "quote": "and K has found out who Selena really is um and has sworn to keep it a secret"
-            },
-            {
-              "source": "video",
-              "video_id": "R1Us5YKAb-E",
-              "t_sec": 421,
-              "quote": "he also found out the very end of the last book that Selena and aen are the same person he found out that Selena is aen"
+              "video_id": "Y9zWATZMzVw",
+              "t_sec": 251,
+              "quote": "they were both so scarred and so broken that they kind of built each other back up"
             }
           ]
         },
         {
-          "value": "forbidden_love",
+          "value": "who_did_this_to_you",
           "citations": [
             {
               "source": "video",
-              "video_id": "Kynz9qrUzDE",
-              "t_sec": 572,
-              "quote": "and i know that like their relationship is sort of forbidden but honestly honestly who cares"
+              "video_id": "x1i4kNT43d8",
+              "t_sec": 1878,
+              "quote": "he undresses her and he sees her scars from when she was in the prison camp he dead ass not a word of a lie I swear I would not lie to you right now he says he whips out the who did this to you"
             }
           ]
         },
         {
-          "value": "rebellion",
+          "value": "wounded_hero",
           "citations": [
             {
               "source": "video",
-              "video_id": "Kynz9qrUzDE",
-              "t_sec": 615,
-              "quote": "Aydian is working with those people he is kind of a rebel i guess you could say in league to the rebels because he doesn't like the king"
+              "video_id": "Y9zWATZMzVw",
+              "t_sec": 239,
+              "quote": "we got to learn so much about her past and kind of all the scars that made her into what she was"
             }
           ]
         }
       ],
-      "summary": "Broken by grief and exiled to the shores of Wendlyn, assassin Celaena Sardothien must train under a cold Fae warrior to master her dormant fire magic before a conqueror's army crushes her homeland.",
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "x1i4kNT43d8",
+              "t_sec": 1899,
+              "quote": "each Scar from the lashings who did that to you when I tell you I screamed when I read that"
+            }
+          ]
+        },
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Y9zWATZMzVw",
+              "t_sec": 174,
+              "quote": "she's really really really unhappy with herself Nima has just died and she is just down on life"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "x1i4kNT43d8",
+              "t_sec": 1880,
+              "quote": "he sees her scars from when she was in the prison camp"
+            }
+          ]
+        }
+      ],
+      "summary": "Exiled to Wendlyn, Celaena Sardothien must master her volatile Fae magic under the brutal tutelage of Prince Rowan Whitethorn. While she confronts her traumatic heritage, a monstrous army gathers to enslave the world, forcing her to choose between hiding and her crown.",
       "evidence_videos": [
+        {
+          "video_id": "Y9zWATZMzVw",
+          "title": "Heir of Fire Review and SPOILER DISCUSSION!",
+          "channel": "PeruseProject",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y9zWATZMzVw",
+          "views": 27253
+        },
         {
           "video_id": "Kynz9qrUzDE",
           "title": "Heir of Fire Reading Vlog | YA Rewind",
@@ -5495,36 +7042,12 @@
           "views": 12043
         },
         {
-          "video_id": "yRCCFlvBeu8",
-          "title": "HEIR OF FIRE BY SARAH J MAAS | booktalk with XTINEMAY",
-          "channel": "polandbananasBOOKS",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yRCCFlvBeu8",
-          "views": 173649
-        },
-        {
           "video_id": "x1i4kNT43d8",
           "title": "giving SARAH J. MAAS one more chance with HEIR OF FIRE (I regret it everything)",
           "channel": "shitty book club",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=x1i4kNT43d8",
           "views": 140130
-        },
-        {
-          "video_id": "ouLZAi4ZM0A",
-          "title": "Sarah J. Maas on 'Heir of Fire' (Throne of Glass Book 3)",
-          "channel": "Bloomsbury Publishing",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ouLZAi4ZM0A",
-          "views": 82216
-        },
-        {
-          "video_id": "R1Us5YKAb-E",
-          "title": "everything that happened in Heir of Fire by Sarah J. Maas (Part 1)",
-          "channel": "Books by Nichelle",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=R1Us5YKAb-E",
-          "views": 31498
         }
       ],
       "indie_spotlight": false,
@@ -5541,7 +7064,8 @@
       "series_status": "ongoing",
       "pages": 805,
       "pub_year": 2020,
-      "isbn13": null,
+      "isbn13": "9781408884416",
+      "in_kindle_unlimited": null,
       "setting": [
         "urban_fantasy",
         "fae"
@@ -5673,6 +7197,57 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "6ph_0an3fbE",
+              "t_sec": 638,
+              "quote": "this was a book where it really talked a lot about grief especially I loved that this was a book that talked a lot about grief"
+            },
+            {
+              "source": "blurb",
+              "quote": "this richly inventive new fantasy series by #1 New York Times bestselling author Sarah J. Maas delves into the heartache of loss"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "RHziop-9Fw8",
+              "t_sec": 143,
+              "quote": "the whole devil's pack with danicas also are brutally brutally murdered this although happens early early on it was really kind of traumatic"
+            },
+            {
+              "source": "video",
+              "video_id": "vlhoxShemvY",
+              "t_sec": 658,
+              "quote": "she finds Danica on her bed in a pot then Bryce goes back outside the apartment and catches sight of a demon"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "tt_7685393595871939862",
+              "t_sec": 44,
+              "quote": "He's an angel, but he is also a slave cause he was part of a rebellion. So he is owned by one of the archangels"
+            },
+            {
+              "source": "video",
+              "video_id": "vlhoxShemvY",
+              "t_sec": 178,
+              "quote": "everyone who was involved was punished by being enslaved by Archangel who won and who is still in power Sandra and she tortured them"
+            }
+          ]
+        }
+      ],
       "summary": "Part-Fae party girl Bryce Quinlan wants vengeance when a demon slaughters her best friends. Paired with Hunt Athalar, an enslaved Fallen angel assassin, she scours the neon streets of Crescent City for a brutal killer.",
       "evidence_videos": [
         {
@@ -5730,7 +7305,8 @@
       "series_status": "ongoing",
       "pages": 848,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9781408884447",
+      "in_kindle_unlimited": null,
       "setting": [
         "urban_fantasy",
         "fae"
@@ -5814,6 +7390,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Thrown through a dimensional rift into the strange courts of Prythian, Bryce Quinlan scrambles to find a way back to Midgard before the tyrannous Asteri break her captured mate in their underground torture cells.",
       "evidence_videos": [
         {
@@ -5871,7 +7448,8 @@
       "series_status": "ongoing",
       "pages": 816,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9781408884423",
+      "in_kindle_unlimited": null,
       "setting": [
         "urban_fantasy",
         "fae"
@@ -5985,6 +7563,47 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Gjumlbz4ybI",
+              "t_sec": 2449,
+              "quote": "Sophie had drowned by the time our divers picked her up next chapter starts with the morgue was cold and quiet and empty"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Gjumlbz4ybI",
+              "t_sec": 884,
+              "quote": "Sabine and Amelia who we also don't like just basically beat the crap out of Ethan and the younger sister drops Ethan off"
+            },
+            {
+              "source": "video",
+              "video_id": "W4Qu5Qz3UJ8",
+              "t_sec": 1818,
+              "quote": "the harpy starts to antagonize the trio slicing Run's face with a knife while Bryce begs her to stop"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "W4Qu5Qz3UJ8",
+              "t_sec": 120,
+              "quote": "Sophie an oon Rebel who has infiltrated cavala to extract an important asset her brother Emil Sophie and her brother are both human"
+            }
+          ]
+        }
+      ],
       "summary": "Bryce Quinlan and Hunt Athalar crave a peaceful life together in Crescent City, but rebel whispers drag them right into an armed uprising against the Asteri rulers, exposing long-buried secrets that could spark a planetary revolt.",
       "evidence_videos": [
         {
@@ -6034,7 +7653,8 @@
       "series_status": "ongoing",
       "pages": 640,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9780349437026",
+      "in_kindle_unlimited": null,
       "setting": [
         "dragons",
         "war_college"
@@ -6142,6 +7762,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Having barely survived her first year at Basgiath War College, Violet Sorrengail faces a sadistic new vice commandant, brutal flight training, and the deadly burden of revolutionary secrets shared with dragon rider Xaden Riorson.",
       "evidence_videos": [
         {
@@ -6199,7 +7820,8 @@
       "series_status": "complete",
       "pages": 987,
       "pub_year": 2018,
-      "isbn13": null,
+      "isbn13": "9781408872918",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -6310,6 +7932,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Imprisoned in an iron coffin by Queen Maeve, Aelin Galathynius clings to sanity through relentless torture while Rowan Whitethorn leads their scattered companions in a desperate continental war to free Terrasen.",
       "evidence_videos": [
         {
@@ -6375,7 +7998,8 @@
       "series_status": null,
       "pages": 448,
       "pub_year": 2020,
-      "isbn13": null,
+      "isbn13": "9780316428453",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic"
       ],
@@ -6484,6 +8108,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "When her twin sister is found butchered with her heart carved out, young witch Emilia breaks every family rule to summon Wrath, an arrogant prince of Hell, binding him to help her hunt the murderer across Palermo.",
       "evidence_videos": [
         {
@@ -6557,7 +8182,8 @@
       "series_status": "ongoing",
       "pages": 432,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9781419760877",
+      "in_kindle_unlimited": null,
       "setting": [
         "trials",
         "court_politics"
@@ -6641,6 +8267,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Isla Crown rules the starving Wildling islands without the deadly magic her rivals expect. To break the centuries-old curses blighting six island nations, she must bluff her way through the Centennial games, where one ruler must perish.",
       "evidence_videos": [
         {
@@ -6691,6 +8318,7 @@
       "pages": 520,
       "pub_year": 2026,
       "isbn13": null,
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -6809,6 +8437,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Raised among exiled seafaring nomads, guard apprentice Brynn visits the mainland market only to accidentally violate a century-old treaty. A tense encounter with a lethal enemy soldier suddenly awakens powers she was taught to fear.",
       "evidence_videos": [
         {
@@ -6866,7 +8495,8 @@
       "series_status": "ongoing",
       "pages": 428,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781419760907",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -7013,6 +8643,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Crowned ruler of Lightlark, Isla Crown struggles to govern an island splintered by centuries of distrust. When repressed memories resurface, she finds her loyalties torn between the sun king she chose and the shadowy night ruler she forgot.",
       "evidence_videos": [
         {
@@ -7070,7 +8701,8 @@
       "series_status": null,
       "pages": 645,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781911746294",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic"
       ],
@@ -7212,6 +8844,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Lilia lands a scholarship at Dracadia University on an isolated, fogbound island, hunting a cure for the strange illness that killed her mother. Her grim research soon draws the ruthless scrutiny of Dr. Devryck Bramwell, her brilliant, hostile pathology professor.",
       "evidence_videos": [
         {
@@ -7269,7 +8902,8 @@
       "series_status": "complete",
       "pages": 400,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9780356519494",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "court_politics"
@@ -7327,6 +8961,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "In the mist-choked kingdom of Blunder, Elspeth Spindle hides a sinister spirit trapped inside her mind. When an outlaw highwayman ambushes her in the woods, he drafts her into a clandestine quest to gather twelve magical Providence cards.",
       "evidence_videos": [
         {
@@ -7376,7 +9011,8 @@
       "series_status": "ongoing",
       "pages": 544,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9780349437064",
+      "in_kindle_unlimited": null,
       "setting": [
         "dragons",
         "war_college"
@@ -7456,6 +9092,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Lessons at Basgiath War College are over, and riders face open rebellion both within their ranks and beyond the borders. Violet Sorrengail must fly past the failing Aretian wards into uncharted lands, hunting for aid before Navarre falls to ruin.",
       "evidence_videos": [
         {
@@ -7513,7 +9150,8 @@
       "series_status": null,
       "pages": 465,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781538769256",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "trials"
@@ -7607,6 +9245,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Ophelia enters Phantasma, a wicked contest held within a shifting, demon-infested manor, desperate to win a wish and find her vanished sister. To survive nine deadly trials, she strikes a bargain with a charming phantom who guards his own lethal agenda.",
       "evidence_videos": [
         {
@@ -7656,7 +9295,8 @@
       "series_status": "complete",
       "pages": 264,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9781665966306",
+      "in_kindle_unlimited": null,
       "setting": [
         "trials",
         "court_politics"
@@ -7682,6 +9322,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Alone in the cutthroat slums of Loot while her best friend fights in the capital's lethal trials, Adena scrapes by through clever thievery. Her survival hinges on trusting Mak, a quiet, scarred blacksmith who hides rare abilities of his own.",
       "evidence_videos": [
         {
@@ -7715,7 +9356,8 @@
       "series_status": "complete",
       "pages": 528,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781665954884",
+      "in_kindle_unlimited": null,
       "setting": [
         "trials",
         "court_politics"
@@ -7837,6 +9479,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Street thief Paedyn Gray survives in Ilya by faking psychic gifts, knowing unpowered Ordinaries like her face immediate execution. But after impulsively saving an imperial prince, she is thrust into the brutal Purging Trials against the kingdom's lethal Elites.",
       "evidence_videos": [
         {
@@ -7861,7 +9504,7 @@
           "channel": "Beck Leavesley",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=WWcH3gVT5UQ",
-          "views": 53139
+          "views": 53145
         },
         {
           "video_id": "BJ44AJvlcLw",
@@ -7877,7 +9520,7 @@
           "channel": "chandler ainsley",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=1rmK6rWgXxo",
-          "views": 15321
+          "views": 15322
         },
         {
           "video_id": "tt_7283925937052192046",
@@ -7902,7 +9545,8 @@
       "series_status": "ongoing",
       "pages": 624,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9781538774205",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae"
       ],
@@ -8011,6 +9655,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Thieving in the desert city to survive, Saeris Fane accidentally draws an ancient runed blade and triggers a dormant gateway. Stranded in a frozen expanse overrun by Fae and monsters, she must rely on an arrogant warrior to guide her home.",
       "evidence_videos": [
         {
@@ -8058,17 +9703,162 @@
       "canonical_url": "https://romantasyguide.com/books/quicksilver/"
     },
     {
+      "slug": "radiance",
+      "title": "Radiance",
+      "author": "Grace Draven",
+      "tier": "B",
+      "series": "Wraith Kings",
+      "series_slug": "wraith-kings",
+      "series_position": 1,
+      "series_status": "ongoing",
+      "pages": null,
+      "pub_year": 2015,
+      "isbn13": "9781641972222",
+      "in_kindle_unlimited": null,
+      "setting": [
+        "court_politics"
+      ],
+      "spice": {
+        "value": 3,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "RmdjjItIuyg",
+            "t_sec": 321,
+            "quote": "the love scenes were gorgeous without giving me an anatomy lesson and i thought how did she do this"
+          },
+          {
+            "source": "video",
+            "video_id": "eDwd6-gN8sY",
+            "t_sec": 324,
+            "quote": "Nobody got the words to explain how hot those scenes were, hmmm. Except for Grace Draven."
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "RmdjjItIuyg",
+            "t_sec": 468,
+            "quote": "We go from beautiful love story to extreme cliffhanger slash i really want to know what happens"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "arranged_marriage",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "eDwd6-gN8sY",
+              "t_sec": 34,
+              "quote": "Our spare heir leads are forced to marry because their families want a political alliance."
+            }
+          ]
+        },
+        {
+          "value": "forbidden_love",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "RmdjjItIuyg",
+              "t_sec": 425,
+              "quote": "the humans in the kai they are not getting along certain groups of them"
+            }
+          ]
+        },
+        {
+          "value": "slow_burn",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "eDwd6-gN8sY",
+              "t_sec": 306,
+              "quote": "Their slow burn romance knocked me so hard I went comatose."
+            }
+          ]
+        },
+        {
+          "value": "court_intrigue",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "fkcD2dGlgIg",
+              "t_sec": 91,
+              "quote": "two people brought together by by the trappings of duty and politics we'll discover they are destined for each other"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "eDwd6-gN8sY",
+              "t_sec": 414,
+              "quote": "A character dies & their home is described as a painting of grief."
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "eDwd6-gN8sY",
+              "t_sec": 385,
+              "quote": "It's raining men, & by \"men\" I mean body parts. Slicey dicey chicks are my favorite."
+            }
+          ]
+        }
+      ],
+      "summary": "Human princess Ildiko and Kai prince Brishen enter a political marriage even though neither finds the other attractive. Facing cultural divides and court intrigue together, their reluctant alliance turns into genuine devotion.",
+      "evidence_videos": [
+        {
+          "video_id": "eDwd6-gN8sY",
+          "title": "She’s Human, He's Not, & They’re Contract Married | Radiance by Grace Draven",
+          "channel": "Fangirl Musings",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eDwd6-gN8sY",
+          "views": 3952
+        },
+        {
+          "video_id": "fkcD2dGlgIg",
+          "title": "Radiance by Grace Draven | Book Review | Wraith King Series",
+          "channel": "Natasha Harper",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fkcD2dGlgIg",
+          "views": 1915
+        },
+        {
+          "video_id": "RmdjjItIuyg",
+          "title": "Radiance Review & Wraith Kings Series TBR // Grace Draven Series",
+          "channel": "Mama Needs To Read Romance!",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RmdjjItIuyg",
+          "views": 1568
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/radiance/"
+    },
+    {
       "slug": "rebel-witch",
       "title": "Rebel Witch",
       "author": "Kristen Ciccarelli",
       "tier": "B",
       "series": "The Crimson Moth",
-      "series_slug": null,
-      "series_position": null,
-      "series_status": null,
+      "series_slug": "the-crimson-moth",
+      "series_position": 2,
+      "series_status": "ongoing",
       "pages": 464,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781250866929",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "court_politics"
@@ -8203,6 +9993,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Hunted across the republic after her secret identity is exposed, Rune Winters reluctantly joins forces with a ruthless witch revolutionary to stay alive. Meanwhile, witch hunter Gideon Sharpe faces the bitter truth of his betrayal as a bloody coup takes hold.",
       "evidence_videos": [
         {
@@ -8260,7 +10051,8 @@
       "series_status": "complete",
       "pages": 400,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9781398530126",
+      "in_kindle_unlimited": null,
       "setting": [
         "trials",
         "court_politics"
@@ -8411,6 +10203,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Having assassinated the king, Paedyn Gray flees into the brutal desert known as the Scorches. Hot on her trail is Kai Azer, now the royal Enforcer sworn to drag the woman he loves back to the capital in chains.",
       "evidence_videos": [
         {
@@ -8468,7 +10261,8 @@
       "series_status": "ongoing",
       "pages": 397,
       "pub_year": 2019,
-      "isbn13": null,
+      "isbn13": "9781951607005",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "court_politics"
@@ -8566,6 +10360,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Sultanate politics threaten Princess Naime’s rightful claim to the council, while a neighboring empire plots to extinguish magic altogether. Desperate to protect her people, she seeks a quiet partnership with Makram, a visiting prince gifted with feared death magic.",
       "evidence_videos": [
         {
@@ -8623,7 +10418,8 @@
       "series_status": "ongoing",
       "pages": 450,
       "pub_year": 2026,
-      "isbn13": null,
+      "isbn13": "9781682816752",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -8718,6 +10514,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Wrenched from her lover during a violent raid, Princess Odessa Cross flees across Calandra while guarding a frightened young girl. With monstrous predators on the march, she unearths an ancient shapeshifting bloodline that could alter the five kingdoms forever.",
       "evidence_videos": [
         {
@@ -8767,7 +10564,8 @@
       "series_status": "ongoing",
       "pages": 461,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9780008711672",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -8909,6 +10707,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Stripped of her magic after her kingdom falls, Princess Briony Rosewood is auctioned off to her conquerors as a living battery. Her buyer is Toven Hearst, an arrogant enemy noble from a ruthless house and the boy she secretly loved years ago.",
       "evidence_videos": [
         {
@@ -8966,7 +10765,8 @@
       "series_status": null,
       "pages": 517,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9780008588229",
+      "in_kindle_unlimited": null,
       "setting": [
         "mythology_retelling"
       ],
@@ -9070,6 +10870,42 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "J9r3025gBSQ",
+              "t_sec": 810,
+              "quote": "I also did cry when Roman remembered his sister that was a really sweet moment to me too and I was just like he's having this memory of this of his sister and he doesn't know that she's dead yet"
+            },
+            {
+              "source": "video",
+              "video_id": "d9Y0jHcPr2c",
+              "t_sec": 2329,
+              "quote": "it ending with like forest and Sarah not making it and dying like that was so sad"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "VgkLalOIpW0",
+              "t_sec": 984,
+              "quote": "someone would die in front of one of the main characters and then his dead body fell into her lap and then I was like sorry like random very graphic scenes"
+            },
+            {
+              "source": "video",
+              "video_id": "VgkLalOIpW0",
+              "t_sec": 1574,
+              "quote": "she finds her dead body next to her brother's dead body in the rumble that's what I [ __ ] mean that's what I [ __ ] mean that's graphic"
+            }
+          ]
+        }
+      ],
       "summary": "Roman Kitt awakens behind enemy lines with no memory of his marriage, writing propaganda for an invading god. Back home, Iris Winnow risks everything to reach him through their enchanted typewriters, slipping secret letters beneath the door.",
       "evidence_videos": [
         {
@@ -9101,6 +10937,196 @@
       "canonical_url": "https://romantasyguide.com/books/ruthless-vows/"
     },
     {
+      "slug": "shadows-so-cruel",
+      "title": "Shadows So Cruel",
+      "author": "Liv Zander",
+      "tier": "B",
+      "series": "Court of Ravens",
+      "series_slug": "court-of-ravens",
+      "series_position": 2,
+      "series_status": null,
+      "pages": 480,
+      "pub_year": 2023,
+      "isbn13": "9781955871136",
+      "in_kindle_unlimited": null,
+      "setting": [
+        "gothic",
+        "court_politics"
+      ],
+      "spice": {
+        "value": 5,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "-PFcZNlSo-E",
+            "t_sec": 802,
+            "quote": "Anyways, the spice was five out of five, guys. She's knocking it out of the [ __ ] park again."
+          },
+          {
+            "source": "video",
+            "video_id": "8k0lSy-rNcc",
+            "t_sec": 187,
+            "quote": "It's very very grapey, kinky. Kinkier than I've ever, you know, read, experienced. Yeah. Yeah. She she graphically describes the grapes."
+          }
+        ]
+      },
+      "ending": {
+        "value": "soft_ending",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "-PFcZNlSo-E",
+            "t_sec": 568,
+            "quote": "It's just sort of tying all the loose ends that were created in the first book. Uh, but I think that she did it well, that every loose end was tied."
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 98,
+              "quote": "And I love the multiple POV. Like that's like probably one of my favorite things now is like, okay, I can get it from her perspective and then his and then another his and then another his."
+            }
+          ]
+        },
+        {
+          "value": "fated_mates",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "-PFcZNlSo-E",
+              "t_sec": 1603,
+              "quote": "I love the reveal that we have for the fact that she is Malier's faded mate, which we already know, but the reason why that she was supposed to be the one who died instead of his sister"
+            },
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 77,
+              "quote": "And they just and you know like they don't immediately find out that they're mates and be like, \"Oh my gosh, I love you.\""
+            }
+          ]
+        },
+        {
+          "value": "morally_grey_hero",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 28,
+              "quote": "Usually in series, you know, you got the big bad like morally gray man, usually a man, and then you have, you know, like they find they they hate each other."
+            }
+          ]
+        },
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 37,
+              "quote": "They're enemies, right? And then they find out that they're mates. And then all of a sudden they're like, \"Oh my gosh, I love you so much.\""
+            }
+          ]
+        },
+        {
+          "value": "dark_romance",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 448,
+              "quote": "I always told you that like I didn't think that like the the dark dark romance things were for me."
+            },
+            {
+              "source": "video",
+              "video_id": "edF3ZdS14bg",
+              "t_sec": 14,
+              "quote": "In Shadows So Cruel by Liv Zander, prepare to enter a dark and emotionally charged romance where passion and pain collide."
+            }
+          ]
+        },
+        {
+          "value": "revenge",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 550,
+              "quote": "Lord Brisbane I thought you know cuz they were he's find him bring him back and then I was like well and we're 10 pages from the end here and where is he and then there he was graphic beautiful revenge"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "-PFcZNlSo-E",
+              "t_sec": 350,
+              "quote": "buckle up. Buttercup is what the content warnings are. Um, graphic violence and gore, graphic murder, graphic assault, explicit sex, mentions of infant death"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "-PFcZNlSo-E",
+              "t_sec": 359,
+              "quote": "infertility, mention of miscarried, explicit torture, essay, rape, [clears throat] not of MC, not too graphic. Okay. Knife play, blood play, breath play, impact play."
+            }
+          ]
+        },
+        {
+          "value": "sexual_assault_noncon",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "8k0lSy-rNcc",
+              "t_sec": 187,
+              "quote": "It's very very grapey, kinky. Kinkier than I've ever, you know, read, experienced. Yeah. Yeah. She she graphically describes the grapes."
+            }
+          ]
+        }
+      ],
+      "summary": "Galantia flees her captors on white wings, but Malier and Sabian are determined to reclaim their white raven. As war shadows the sky, the trio must confront painful secrets and a past that threatens to shackle them forever.",
+      "evidence_videos": [
+        {
+          "video_id": "8k0lSy-rNcc",
+          "title": "Episode 3: Book Review | Court of Ravens Duet by Liv Zander (Feathers So Vicious & Shadows So Cruel)",
+          "channel": "Aubree & Dacia",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8k0lSy-rNcc",
+          "views": 503
+        },
+        {
+          "video_id": "-PFcZNlSo-E",
+          "title": "Episode 84: Shadows so Cruel - Book Review {Spoiler Free Beginning!}",
+          "channel": "Damsels After Dark",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-PFcZNlSo-E",
+          "views": 151
+        },
+        {
+          "video_id": "edF3ZdS14bg",
+          "title": "Shadows So Cruel _ Liv Zander",
+          "channel": "NextPage Audio",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=edF3ZdS14bg",
+          "views": 10
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/shadows-so-cruel/"
+    },
+    {
       "slug": "shield-of-sparrows",
       "title": "Shield of Sparrows",
       "author": "Devney Perry",
@@ -9111,7 +11137,8 @@
       "series_status": "ongoing",
       "pages": 592,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781649378514",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -9259,6 +11286,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Traded away by her father to cement a northern treaty, Princess Odessa embarks on a harsh trek across monster-infested lands alongside a surly warrior hunter sworn to guard her.",
       "evidence_videos": [
         {
@@ -9314,17 +11342,313 @@
       "canonical_url": "https://romantasyguide.com/books/shield-of-sparrows/"
     },
     {
+      "slug": "six-scorched-roses",
+      "title": "Six Scorched Roses",
+      "author": "Carissa Broadbent",
+      "tier": "B",
+      "series": "Crowns of Nyaxia",
+      "series_slug": "crowns-of-nyaxia",
+      "series_position": null,
+      "series_status": "ongoing",
+      "pages": 204,
+      "pub_year": 2023,
+      "isbn13": "9781957779034",
+      "in_kindle_unlimited": null,
+      "setting": [
+        "vampires",
+        "gothic"
+      ],
+      "spice": {
+        "value": 3,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "bMbS5B6C8b4",
+            "t_sec": 107,
+            "quote": "there was only one scene but when it did happen I'd give it about three Chili pepper rating"
+          },
+          {
+            "source": "video",
+            "video_id": "1szc0ZqFGAA",
+            "t_sec": 1524,
+            "quote": "then we hit chapter 19 and they do the deed the tension explodes"
+          }
+        ]
+      },
+      "ending": {
+        "value": "standalone_hea",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "1szc0ZqFGAA",
+            "t_sec": 1813,
+            "quote": "now you've gotten that out the way you get to go live"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "retelling",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "r1kABHgeuIQ",
+              "t_sec": 28,
+              "quote": "overall Beauty and the Beast retelling which we love delightful"
+            }
+          ]
+        },
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "bMbS5B6C8b4",
+              "t_sec": 81,
+              "quote": "which pretty much goes from an unconventional friendship to lovers"
+            }
+          ]
+        },
+        {
+          "value": "slow_burn",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "1szc0ZqFGAA",
+              "t_sec": 1350,
+              "quote": "I'm a big Slow Burn lover because I love when there is built tension"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "r1kABHgeuIQ",
+              "t_sec": 114,
+              "quote": "her younger sister is born and her mother dies in the process of giving birth"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "r1kABHgeuIQ",
+              "t_sec": 1580,
+              "quote": "he takes a sword and stabs the man holding a knife to her throat"
+            }
+          ]
+        }
+      ],
+      "summary": "Lilith, a scientist born with a terminal illness, strikes a dangerous bargain with the vampire Vale to save her god-cursed town. She offers six roses for six vials of blood, hoping to synthesize a cure for a decaying plague.",
+      "evidence_videos": [
+        {
+          "video_id": "r1kABHgeuIQ",
+          "title": "I read 🐍The Serpent & The Wings of Night 🧛 Novella so you don't have to!  (Six Scorched Roses Recap)",
+          "channel": "Books by Nichelle",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=r1kABHgeuIQ",
+          "views": 1402
+        },
+        {
+          "video_id": "bMbS5B6C8b4",
+          "title": "Book Summary: Six Scorched Roses by Carissa Broadbent #bookish #booktube #fantasybook",
+          "channel": "Besties Books and Brews",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bMbS5B6C8b4",
+          "views": 707
+        },
+        {
+          "video_id": "1szc0ZqFGAA",
+          "title": "EP 75 -Take Me To Bed Vamp Daddy (Six Scorched Roses) FT alittlebitbooked - A Book and A Bev Podcast",
+          "channel": "A Book and A Bev",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1szc0ZqFGAA",
+          "views": 121
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/six-scorched-roses/"
+    },
+    {
+      "slug": "slaying-the-vampire-conqueror",
+      "title": "Slaying the Vampire Conqueror",
+      "author": "Carissa Broadbent",
+      "tier": "B",
+      "series": "Crowns of Nyaxia",
+      "series_slug": "crowns-of-nyaxia",
+      "series_position": null,
+      "series_status": "ongoing",
+      "pages": 368,
+      "pub_year": 2025,
+      "isbn13": "9781035051731",
+      "in_kindle_unlimited": true,
+      "setting": [
+        "vampires"
+      ],
+      "spice": {
+        "value": 3,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "qe2jKqDYnAE",
+            "t_sec": 232,
+            "quote": "I just love all of their intimate moments and that's not the physical it's the flirtatious moments and the side eyes"
+          },
+          {
+            "source": "video",
+            "video_id": "nWU5oC7b7kQ",
+            "t_sec": 793,
+            "quote": "vampire and I was like that's cool love this text scenes with him and you know being a vampire"
+          }
+        ]
+      },
+      "ending": {
+        "value": "soft_ending",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "qe2jKqDYnAE",
+            "t_sec": 613,
+            "quote": "I just was left a bit underwhelmed at the end yeah that did bug me a bit like I didn't expect it to be all fairy Dairy"
+          },
+          {
+            "source": "video",
+            "video_id": "qe2jKqDYnAE",
+            "t_sec": 604,
+            "quote": "characters within this book will turn up in the next geology um that she's doing the bloodborne geology"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "assassin",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "qe2jKqDYnAE",
+              "t_sec": 63,
+              "quote": "this story follows Selena who is a blind assassin and she's part of this Sisterhood called the art jessen"
+            }
+          ]
+        },
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "qe2jKqDYnAE",
+              "t_sec": 199,
+              "quote": "I also loved the getting to know more about the bloodborne vampires because if you've read any of our other books"
+            }
+          ]
+        },
+        {
+          "value": "hidden_identity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "qe2jKqDYnAE",
+              "t_sec": 115,
+              "quote": "she just has to get close to him and the story basically follows them and about him conquering their land"
+            }
+          ]
+        },
+        {
+          "value": "slow_burn",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "qe2jKqDYnAE",
+              "t_sec": 243,
+              "quote": "just the actions and the way they speak together and oh just the tension and the burn throughout this book"
+            }
+          ]
+        },
+        {
+          "value": "revenge",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "cRKBPpNXIVk",
+              "t_sec": 32,
+              "quote": "These books are absolutely brilliant. If you enjoy vampires and romanty, you like stories of battles and revenge"
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "nWU5oC7b7kQ",
+              "t_sec": 401,
+              "quote": "I didn't realize that this was the first book in castile's POV yeah I didn't realize that and so now I'm like"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "qe2jKqDYnAE",
+              "t_sec": 174,
+              "quote": "throughout the whole book there's battles and there's a lot of situations where um they depend on her"
+            }
+          ]
+        }
+      ],
+      "summary": "Sylina, a blind assassin for the Goddess of Fate, must infiltrate the army of the vampire conqueror Atrius to kill him. Her mission falters as she discovers his true motives and a forbidden connection that threatens her sacred vows.",
+      "evidence_videos": [
+        {
+          "video_id": "qe2jKqDYnAE",
+          "title": "Slaying the Vampire Conqueror book review 🗡️ | Mortal enemies to monster lovers series book 1 ❤️‍🔥",
+          "channel": "Ashleigh's Book List",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qe2jKqDYnAE",
+          "views": 738
+        },
+        {
+          "video_id": "nWU5oC7b7kQ",
+          "title": "Cover to Cover Book Club Live Show: Slaying the Vampire Conqueror",
+          "channel": "Novel Life",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nWU5oC7b7kQ",
+          "views": 619
+        },
+        {
+          "video_id": "cRKBPpNXIVk",
+          "title": "Slaying The Vampire Conqueror by Carissa Broadbent",
+          "channel": "Sophie's Reviews",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cRKBPpNXIVk",
+          "views": 210
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/slaying-the-vampire-conqueror/"
+    },
+    {
       "slug": "spark-of-the-everflame",
       "title": "Spark of the Everflame",
       "author": "Penn Cole",
       "tier": "B",
       "series": "Kindred's Curse",
-      "series_slug": null,
-      "series_position": null,
-      "series_status": null,
+      "series_slug": "kindred-s-curse",
+      "series_position": 1,
+      "series_status": "complete",
       "pages": 416,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9781668085721",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -9466,6 +11790,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Mortal village healer Diem Bellator infiltrates the royal court of the godlike Descended to hunt for her missing mother. Instead of answers, she discovers lethal court intrigue and an arrogant prince who challenges her at every step.",
       "evidence_videos": [
         {
@@ -9523,7 +11848,8 @@
       "series_status": "complete",
       "pages": 480,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9780593126998",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert"
       ],
@@ -9559,6 +11885,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Shield warrior Imani uses tea magic to battle ghuls in the desert kingdom of Qalia. When word arrives that her banished brother still lives, she rides into the lethal outer sands with a fiercely rival guard.",
       "evidence_videos": [
         {
@@ -9600,7 +11927,8 @@
       "series_status": "ongoing",
       "pages": 624,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9781250343161",
+      "in_kindle_unlimited": null,
       "setting": [
         "vampires",
         "court_politics"
@@ -9743,6 +12071,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Imprisoned in her own palace following the bloodbath of the Kejari, vampire princess Oraya faces execution unless she cooperates with Raihn, the former rival who shattered her heart and seized her father’s throne.",
       "evidence_videos": [
         {
@@ -9800,7 +12129,8 @@
       "series_status": null,
       "pages": 484,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9781914425028",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "vampires",
@@ -9948,6 +12278,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Homeless mortal twins Darcy and Tory discover they are secretly Fae royalty and get thrust into cutthroat Zodiac Academy. Four ruthless elemental heirs rule the campus, determined to break the sisters before they can claim their throne.",
       "evidence_videos": [
         {
@@ -10000,12 +12331,13 @@
       "author": "Chloe C. Peñaranda",
       "tier": "B",
       "series": "The Arcanum Order",
-      "series_slug": null,
-      "series_position": null,
-      "series_status": null,
+      "series_slug": "the-arcanum-order",
+      "series_position": 1,
+      "series_status": "ongoing",
       "pages": 528,
       "pub_year": 2026,
       "isbn13": null,
+      "in_kindle_unlimited": null,
       "setting": [],
       "spice": null,
       "ending": null,
@@ -10033,6 +12365,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Street assassin Scythe trades her blades for wand magic when she enters the lethal trials of the Arcanum Order. Paired with a brooding elemental fire mage, she must survive brutal tests while hiding her criminal ties.",
       "evidence_videos": [
         {
@@ -10058,7 +12391,8 @@
       "series_status": "ongoing",
       "pages": 608,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9781496758132",
+      "in_kindle_unlimited": null,
       "setting": [
         "urban_fantasy"
       ],
@@ -10226,6 +12560,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Dianna serves a cruel god-king as an assassin to keep her sister alive. Sent to steal a world-ending relic, she clashes with Samkiel, an exiled warrior deity who might be the only being capable of killing her.",
       "evidence_videos": [
         {
@@ -10291,7 +12626,8 @@
       "series_status": null,
       "pages": 354,
       "pub_year": 2019,
-      "isbn13": null,
+      "isbn13": "9780593975183",
+      "in_kindle_unlimited": true,
       "setting": [
         "court_politics"
       ],
@@ -10446,6 +12782,30 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "QOz6ibJcARA",
+              "t_sec": 305,
+              "quote": "this brainwashed girl who was like low-key abused as a child like did this to you"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "dPe7nE6v31g",
+              "t_sec": 507,
+              "quote": "it talks about like slitting someone's throat and blood being everywhere and talks about like gutting someone"
+            }
+          ]
+        }
+      ],
       "summary": "Princess Lara spent fifteen years training to assassinate King Aren and hand his impenetrable island bridge to her starving homeland. Married to her target as a spy, she quickly finds the enemy ruler far more honorable than expected.",
       "evidence_videos": [
         {
@@ -10511,7 +12871,8 @@
       "series_status": null,
       "pages": 416,
       "pub_year": 2019,
-      "isbn13": null,
+      "isbn13": "9781338306040",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "jinn"
@@ -10537,6 +12898,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "In the Silk Road city of Noor, human survivor Fatima carries living djinn fire in her veins. When a fresh assassination shatters the city's peace, she is pulled into a clash between rival clans of desert spirits.",
       "evidence_videos": [
         {
@@ -10570,30 +12932,26 @@
       "series_status": "complete",
       "pages": 544,
       "pub_year": 2017,
-      "isbn13": null,
+      "isbn13": "9780008301897",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "jinn",
         "court_politics"
       ],
       "spice": null,
-      "ending": null,
+      "ending": {
+        "value": "soft_ending",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "dn0wFbwy-tk",
+            "t_sec": 175,
+            "quote": "it sets the stage beautifully for the second book the kingdom of copper so if you've ever wanted to know the difference"
+          }
+        ]
+      },
       "tropes": [
-        {
-          "value": "court_intrigue",
-          "citations": [
-            {
-              "source": "video",
-              "video_id": "lfX-wlZJVxk",
-              "t_sec": 63,
-              "quote": "There is so much political intrigue. There's a lot of plot going on here and overall I need to read the second book like right now."
-            },
-            {
-              "source": "blurb",
-              "quote": "And when Nahri decides to enter this world, she learns that true power is fierce and brutal. That magic cannot shield her from the dangerous web of court politics."
-            }
-          ]
-        },
         {
           "value": "dual_pov",
           "citations": [
@@ -10606,25 +12964,34 @@
             {
               "source": "video",
               "video_id": "djkIvPEWR9U",
-              "t_sec": 1379,
-              "quote": "having two protagonists also gives us a much more nuanced understanding of the state of affairs in devabad and the magical world"
+              "t_sec": 65,
+              "quote": "it follows two protagonists nari and ali zaid nari is a magical healer swindler and thief from cairo"
             }
           ]
         },
         {
-          "value": "healer_heroine",
+          "value": "court_intrigue",
           "citations": [
             {
-              "source": "video",
-              "video_id": "bzpnMi2dpn8",
-              "t_sec": 33,
-              "quote": "she is somebody who can detect illness in people and has been kind of a healer for a while"
+              "source": "blurb",
+              "quote": "she learns that true power is fierce and brutal. That magic cannot shield her from the dangerous web of court politics."
             },
             {
               "source": "video",
+              "video_id": "dn0wFbwy-tk",
+              "t_sec": 141,
+              "quote": "the second half of this book largely focuses on character character development their relationships and a lot of politics within the city"
+            }
+          ]
+        },
+        {
+          "value": "hidden_identity",
+          "citations": [
+            {
+              "source": "video",
               "video_id": "djkIvPEWR9U",
-              "t_sec": 68,
-              "quote": "nari is a magical healer swindler and thief from cairo who accidentally one day summons dara who is a magical deva warrior"
+              "t_sec": 644,
+              "quote": "she grew up believing that she was human and then she discovers that she is actually she hails from basically the ruling family"
             }
           ]
         },
@@ -10643,19 +13010,39 @@
           "value": "rebellion",
           "citations": [
             {
-              "source": "blurb",
-              "quote": "In Daevabad, behind gilded brass walls laced with enchantments, behind the six gates of the six djinn tribes, old resentments are simmering. A young prince dreams of rebellion."
-            },
-            {
               "source": "video",
               "video_id": "bzpnMi2dpn8",
-              "t_sec": 139,
-              "quote": "and there's a lot of just like political turmoil stuff and he is very involved in the political uprising of the shafit"
+              "t_sec": 140,
+              "quote": "he is very involved in the political uprising of the shafit who are like a half human half gin people"
+            }
+          ]
+        },
+        {
+          "value": "enemies_to_lovers",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "7qEyHPPUxcU",
+              "t_sec": 53,
+              "quote": "the criticism that people are having they're like where did this come from like you guys hate each other half the time"
             }
           ]
         }
       ],
-      "summary": "Hustling marks on the streets of eighteenth-century Cairo, clever con artist Nahri accidentally summons an ancient djinn warrior during a fake exorcism. Fleeing across the desert together, he escorts her to the legendary magical capital of Daevabad.",
+      "content_warnings": [
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "GxnNdHx-4w0",
+              "t_sec": 1164,
+              "quote": "he then sent to our King saying to him behold I have arrived D therefore submit thyself to my authority"
+            }
+          ]
+        }
+      ],
+      "summary": "Nahri, a talented con artist in eighteenth-century Cairo, accidentally summons a mysterious djinn warrior named Dara. Together, they flee across magical sands to Daevabad, where Nahri must confront her hidden heritage amidst a volatile city of warring elemental tribes.",
       "evidence_videos": [
         {
           "video_id": "evVI4hFBQkE",
@@ -10671,7 +13058,31 @@
           "channel": "Thoughts on Tomes",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=bzpnMi2dpn8",
-          "views": 11052
+          "views": 11054
+        },
+        {
+          "video_id": "dn0wFbwy-tk",
+          "title": "Middle-Eastern Fantasy Goodness! - The City of Brass Book Review - Raki Turkish Drink",
+          "channel": "The Tipsy Trope",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dn0wFbwy-tk",
+          "views": null
+        },
+        {
+          "video_id": "7qEyHPPUxcU",
+          "title": "The City of Brass SPOILERS || April 2018",
+          "channel": "What Cass Read",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7qEyHPPUxcU",
+          "views": null
+        },
+        {
+          "video_id": "GxnNdHx-4w0",
+          "title": "The Story of the City of Brass, from the Arabian Nights",
+          "channel": "Neuralsurfer Audiobooks & Films for Creative Minds",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GxnNdHx-4w0",
+          "views": 10729
         },
         {
           "video_id": "djkIvPEWR9U",
@@ -10679,15 +13090,7 @@
           "channel": "Jordan Harvey",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=djkIvPEWR9U",
-          "views": 8874
-        },
-        {
-          "video_id": "lfX-wlZJVxk",
-          "title": "The City of Brass - Spoiler Free Book Review",
-          "channel": "Still Waiting For My Satyr",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=lfX-wlZJVxk",
-          "views": 5404
+          "views": 8876
         }
       ],
       "indie_spotlight": false,
@@ -10704,7 +13107,8 @@
       "series_status": null,
       "pages": 378,
       "pub_year": 2018,
-      "isbn13": null,
+      "isbn13": "9780316310277",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -10767,6 +13171,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Stolen to the High Court of Faerie as a child, mortal Jude will do anything to earn a place among the immortal nobility. Standing in her way is Prince Cardan, an arrogant royal who delights in tormenting her.",
       "evidence_videos": [
         {
@@ -10791,7 +13196,7 @@
           "channel": "Elliot Brooks",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=4TLjXgvcCKM",
-          "views": 29805
+          "views": 29807
         },
         {
           "video_id": "tt_7492068673914473735",
@@ -10816,7 +13221,8 @@
       "series_status": "complete",
       "pages": 784,
       "pub_year": 2020,
-      "isbn13": null,
+      "isbn13": "9780008239497",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "jinn",
@@ -10853,6 +13259,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Stripped of her magic and stranded in Cairo, Nahri must find a way back to Daevabad before civil war consumes the magical capital. Together with exiled prince Ali, she prepares to challenge a tyrant to save their people.",
       "evidence_videos": [
         {
@@ -10886,7 +13293,8 @@
       "series_status": "ongoing",
       "pages": 480,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9780593955024",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae"
       ],
@@ -11016,6 +13424,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Erik Bloodsong, pirate king of the Ever, raids the human coast and abducts Princess Livia to exact revenge on her royal family. Trapped aboard his flagship, Livia must outwit a ruthless captain who remembers her from childhood.",
       "evidence_videos": [
         {
@@ -11060,12 +13469,13 @@
       "author": "Thea Guanzon",
       "tier": "B",
       "series": "The Hurricane Wars",
-      "series_slug": null,
-      "series_position": null,
+      "series_slug": "the-hurricane-wars",
+      "series_position": 1,
       "series_status": null,
       "pages": 480,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9780008555832",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -11125,6 +13535,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Orphaned soldier Talasyn secretly wields blinding light magic against the shadows of the invading Night Empire. On the battlefield, her power collides with Prince Alaric's darkness, locking two sworn enemies into an unexpected and explosive struggle.",
       "evidence_videos": [
         {
@@ -11166,7 +13577,8 @@
       "series_status": "complete",
       "pages": 688,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9780316478243",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert",
         "court_politics"
@@ -11254,6 +13666,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Sylvia joins the Jasadi rebellion to reclaim her fallen throne, testing the violent limits of her magic. Across the lines, Prince Arin uncovers shocking deceits behind his empire’s crusade.",
       "evidence_videos": [
         {
@@ -11303,7 +13716,8 @@
       "series_status": "complete",
       "pages": null,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9780316477864",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert",
         "court_politics"
@@ -11415,6 +13829,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Sylvia has spent ten years hiding her outlawed magic in a quiet farming village. When the merciless prince of Nizahl marches into town hunting rebels, a sudden slip threatens to expose her royal blood.",
       "evidence_videos": [
         {
@@ -11456,7 +13871,8 @@
       "series_status": "complete",
       "pages": null,
       "pub_year": null,
-      "isbn13": null,
+      "isbn13": "9780008239480",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "jinn",
@@ -11567,6 +13983,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Bound in a loveless political marriage, Nahri builds a magical infirmary inside Daevabad's gilded, treacherous palace. But when exiled prince Ali reappears, bitter tribal rivalries explode into street-level violence.",
       "evidence_videos": [
         {
@@ -11616,7 +14033,8 @@
       "series_status": "complete",
       "pages": 384,
       "pub_year": 2026,
-      "isbn13": null,
+      "isbn13": "9780356522999",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic"
       ],
@@ -11682,6 +14100,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Trapped as the captive bride of Traum’s ruthless new king, Sybil must survive a brutal nationwide tournament. Her solitary weapon is a hollowed, silver-eyed knave who remembers neither his crimes nor his name.",
       "evidence_videos": [
         {
@@ -11698,7 +14117,7 @@
           "channel": "mellovesreading",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=wXemCwSSPio",
-          "views": 10170
+          "views": 10181
         },
         {
           "video_id": "4J6VWviHJ44",
@@ -11706,7 +14125,7 @@
           "channel": "fall into steph",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=4J6VWviHJ44",
-          "views": 2507
+          "views": 2508
         }
       ],
       "indie_spotlight": false,
@@ -11723,7 +14142,8 @@
       "series_status": "complete",
       "pages": 400,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9780316582704",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic"
       ],
@@ -11791,6 +14211,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "At Aisling Cathedral, Sybil dreams prophetic visions whispered by six eerie gods. When her fellow diviners vanish without a trace, she pairs with an irreverent, sword-wielding heretic to hunt the predators responsible.",
       "evidence_videos": [
         {
@@ -11835,12 +14256,13 @@
       "author": "Kat Ross",
       "tier": "C",
       "series": "The Fourth Element",
-      "series_slug": null,
-      "series_position": null,
+      "series_slug": "the-fourth-element",
+      "series_position": 1,
       "series_status": null,
       "pages": 334,
       "pub_year": 2016,
-      "isbn13": null,
+      "isbn13": "9780997236217",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road"
       ],
@@ -11859,6 +14281,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Nazafarin enlists in the elite Water Dogs to avenge her murdered sister, only to find herself telepathically bound to a captive daeva. As their psychic tether tightens, she questions every cruelty of the empire.",
       "evidence_videos": [
         {
@@ -11884,7 +14307,8 @@
       "series_status": null,
       "pages": 336,
       "pub_year": 2019,
-      "isbn13": null,
+      "isbn13": "9780316310420",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -11960,6 +14384,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Banished to the mortal world, Jude Duarte seizes her chance at payback when her twin sister Taryn begs for aid. Posing as Taryn, she sneaks back into the Faerie court to outwit King Cardan.",
       "evidence_videos": [
         {
@@ -11968,7 +14393,7 @@
           "channel": "Pagely",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=NrXJ8uOE5yg",
-          "views": 134752
+          "views": 134791
         },
         {
           "video_id": "4TLjXgvcCKM",
@@ -11976,7 +14401,7 @@
           "channel": "Elliot Brooks",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=4TLjXgvcCKM",
-          "views": 29805
+          "views": 29807
         },
         {
           "video_id": "YQb6T46ku_k",
@@ -12025,7 +14450,8 @@
       "series_status": "complete",
       "pages": 432,
       "pub_year": 2016,
-      "isbn13": null,
+      "isbn13": "9780399171628",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert",
         "court_politics",
@@ -12079,6 +14505,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Separated from Khalid and sheltering in a rebel desert camp, Shahrzad discovers her former sweetheart intends to raze Khorasan to dust. She must awaken her inherited magic before war burns both her husband and her homeland.",
       "evidence_videos": [
         {
@@ -12120,7 +14547,8 @@
       "series_status": "ongoing",
       "pages": 499,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9781250343185",
+      "in_kindle_unlimited": null,
       "setting": [
         "vampires",
         "trials"
@@ -12207,6 +14635,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Human outcast Oraya enters the Kejari, a vicious tournament hosted by the goddess of death, to earn her place among predators. Facing merciless vampires, she strikes a blood-spattered bargain with a lethal rival named Raihn.",
       "evidence_videos": [
         {
@@ -12256,7 +14685,8 @@
       "series_status": null,
       "pages": 355,
       "pub_year": 2016,
-      "isbn13": null,
+      "isbn13": "9781250100207",
+      "in_kindle_unlimited": null,
       "setting": [
         "south_asian",
         "retelling"
@@ -12329,6 +14759,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Branded by a horoscope predicting death and ruin, Princess Maya is traded away in marriage to the mysterious lord of Akaran. In his night-cloaked palace of glass gardens, she discovers her strange new husband harbors world-shattering secrets.",
       "evidence_videos": [
         {
@@ -12386,7 +14817,8 @@
       "series_status": null,
       "pages": null,
       "pub_year": 2026,
-      "isbn13": null,
+      "isbn13": "9781250873101",
+      "in_kindle_unlimited": null,
       "setting": [
         "retelling"
       ],
@@ -12443,6 +14875,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "A sea witch’s curse guarantees Prince Arris will be murdered by his bride unless he finds true love first. To survive a cutthroat marital competition on the Isle of Malys, he barters with an enchanted swan-girl.",
       "evidence_videos": [
         {
@@ -12484,7 +14917,8 @@
       "series_status": null,
       "pages": 350,
       "pub_year": 2020,
-      "isbn13": null,
+      "isbn13": "9780593975213",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -12639,6 +15073,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Hunted as a traitor after King Aren's capture and Ithicana's fall, Lara returns to her desert homeland to recruit her lethal assassin sisters. Together, they stage an audacious rescue mission into the heart of an enemy stronghold.",
       "evidence_videos": [
         {
@@ -12712,7 +15147,8 @@
       "series_status": null,
       "pages": 332,
       "pub_year": 2019,
-      "isbn13": null,
+      "isbn13": "9780316310321",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "court_politics"
@@ -12819,6 +15255,64 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "VJsp8LdocgM",
+              "t_sec": 94,
+              "quote": "Jude files that under things to unpack in therapy later and moves on fast forward to the present day"
+            },
+            {
+              "source": "video",
+              "video_id": "VJsp8LdocgM",
+              "t_sec": 344,
+              "quote": "Jude and the bomb are out here playing Detective Conan in carden's Chambers what do they find Crystal orbs showing his traumatic childhood"
+            }
+          ]
+        },
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "VJsp8LdocgM",
+              "t_sec": 39,
+              "quote": "her foster dad SL the guy who murdered her parents but loves and takes care of the girls as his own"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "VJsp8LdocgM",
+              "t_sec": 934,
+              "quote": "she confronts bailin in the gardens fakes being poisoned herself spits out the antidote and ends him with a dagger to the neck"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "VJsp8LdocgM",
+              "t_sec": 873,
+              "quote": "nikasia uses magic to torture Jude typical and Ora bailin and nasia reveal plans to make cardan irrelevant"
+            },
+            {
+              "source": "video",
+              "video_id": "tt_7704325621945503007",
+              "t_sec": 240,
+              "quote": "Ghost did the whole betrayal that got Jude kidnapped and tortured, and then he disappears."
+            }
+          ]
+        }
+      ],
       "summary": "With High King Cardan bound to obey her orders for a year and a day, Jude secretly pulls the strings of Elfhame. But ruling a cutthroat Faerie court requires outwitting treasonous nobles while resisting Cardan’s infuriating charms.",
       "evidence_videos": [
         {
@@ -12835,7 +15329,7 @@
           "channel": "Elliot Brooks",
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=4TLjXgvcCKM",
-          "views": 29805
+          "views": 29807
         },
         {
           "video_id": "p94H7_cp2q0",
@@ -12868,6 +15362,14 @@
           "platform": "tiktok",
           "url": "https://www.tiktok.com/@kenza_zouarii/video/7671640461055954194",
           "views": 5872
+        },
+        {
+          "video_id": "tt_7704325621945503007",
+          "title": "The Wicked King by Holly Black ⭐️⭐️⭐️⭐️.5 95% Plot // 5% Romance 🌶️0 #BookTok #thewickedking #thecruelprince #",
+          "channel": "@fercanread",
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@fercanread/video/7704325621945503007",
+          "views": 400
         }
       ],
       "indie_spotlight": false,
@@ -12884,7 +15386,8 @@
       "series_status": "complete",
       "pages": 404,
       "pub_year": 2015,
-      "isbn13": null,
+      "isbn13": "9780399171611",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert",
         "court_politics",
@@ -12980,6 +15483,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Shahrzad voluntarily weds the murderous Caliph of Khorasan, determined to execute him for slaying her dearest friend. She buys survival one midnight story at a time, only to discover the teenage monster hides a grief-stricken curse.",
       "evidence_videos": [
         {
@@ -13029,7 +15533,8 @@
       "series_status": "ongoing",
       "pages": null,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9780008529529",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "court_politics",
@@ -13111,6 +15616,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Spirited away to neighboring Tulan, Alizeh weighs a cunning emperor's marriage proposal against her duty to the hidden Jinn. Meanwhile in Ardunia, grief-stricken Prince Kamran hunts down the forces that murdered his grandfather.",
       "evidence_videos": [
         {
@@ -13144,7 +15650,8 @@
       "series_status": null,
       "pages": 416,
       "pub_year": 2025,
-      "isbn13": null,
+      "isbn13": "9781399732055",
+      "in_kindle_unlimited": null,
       "setting": [
         "south_asian",
         "court_politics"
@@ -13242,6 +15749,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Scarred and stripped of her memories by a vicious fall, a truth-reading prosecutor returns to the capital hungry for revenge. Her new assignment pairs her directly with the ruthless high judge she suspects tried to kill her.",
       "evidence_videos": [
         {
@@ -13291,7 +15799,8 @@
       "series_status": "ongoing",
       "pages": 505,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9780062972446",
+      "in_kindle_unlimited": null,
       "setting": [
         "persian_silk_road",
         "court_politics",
@@ -13406,6 +15915,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Alizeh scrubs floors as an overlooked servant, hiding her royal Jinn heritage in plain sight across Ardunia. When Crown Prince Kamran spots her strange eyes and uncovers her identity, ancient prophecies threaten to shatter his kingdom.",
       "evidence_videos": [
         {
@@ -13463,7 +15973,8 @@
       "series_status": "ongoing",
       "pages": 254,
       "pub_year": 2026,
-      "isbn13": null,
+      "isbn13": "9788542243659",
+      "in_kindle_unlimited": null,
       "setting": [
         "dragons",
         "war_college"
@@ -13527,6 +16038,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Basgiath War College cadets march into the smoking valley for Threshing, ready to present themselves before giant, temperamental dragons. Thirteen separate viewpoints reveal the terror, heartbreak, and fierce bonds formed during the lethal bonding ritual.",
       "evidence_videos": [
         {
@@ -13576,12 +16088,35 @@
       "series_status": "complete",
       "pages": 432,
       "pub_year": 2012,
-      "isbn13": null,
+      "isbn13": "9781408832332",
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics",
         "assassins"
       ],
-      "spice": null,
+      "spice": {
+        "value": 0,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "fp0E7Ic_hYQ",
+            "t_sec": 1655,
+            "quote": "was the smut in this book? There is none. Well, then this is gonna be an easy one."
+          },
+          {
+            "source": "video",
+            "video_id": "seE0RjZ4qxc",
+            "t_sec": 23,
+            "quote": "there's one character who has an adorable crush on another character so at the very least it's Crush antiy"
+          },
+          {
+            "source": "video",
+            "video_id": "fp0E7Ic_hYQ",
+            "t_sec": 1734,
+            "quote": "Yeah, there's some light kissing. Light kissing, flirting, over the close kind of stuff. over to over to close."
+          }
+        ]
+      },
       "ending": null,
       "tropes": [
         {
@@ -13678,6 +16213,30 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "7RksT_Q02Tg",
+              "t_sec": 131,
+              "quote": "three other competitors had died all found and forgotten hallways all mutilated beyond recognition"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "LNqaYVSwwL8",
+              "t_sec": 680,
+              "quote": "some dogs show up murdered in in the kennel disemboweled and dismembered and like a little bit eaten"
+            }
+          ]
+        }
+      ],
       "summary": "Imprisoned assassin Celaena Sardothien earns a shot at freedom by competing against twenty-three thieves and cutthroats in the glass castle. But when her rivals turn up dead one by one, the contest becomes a fight for her life.",
       "evidence_videos": [
         {
@@ -13735,7 +16294,8 @@
       "series_status": null,
       "pages": 411,
       "pub_year": 2022,
-      "isbn13": null,
+      "isbn13": "9781778126963",
+      "in_kindle_unlimited": null,
       "setting": [
         "fae",
         "trials"
@@ -13873,6 +16433,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Twelve years in Aurora's subterranean slave pens end abruptly when Lor is snatched away to the gleaming Sun Court. Competing against nine highborn rivals across four deadly trials, she fights to win the Sun King's hand and her freedom.",
       "evidence_videos": [
         {
@@ -13938,7 +16499,8 @@
       "series_status": "complete",
       "pages": 439,
       "pub_year": 2023,
-      "isbn13": null,
+      "isbn13": "9780356519500",
+      "in_kindle_unlimited": null,
       "setting": [
         "gothic",
         "court_politics"
@@ -14042,6 +16604,42 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "6TVnCVKutmI",
+              "t_sec": 397,
+              "quote": "he hasn't been there since he was abused as a kid"
+            },
+            {
+              "source": "video",
+              "video_id": "tt_7678130079787912462",
+              "t_sec": 158,
+              "quote": "the trauma that he endured at the hands of the cards"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Rf8y-lERPo4",
+              "t_sec": 2190,
+              "quote": "Elm is still in prison he just had the conversation with I only's dad"
+            },
+            {
+              "source": "video",
+              "video_id": "Rf8y-lERPo4",
+              "t_sec": 1829,
+              "quote": "Hoth was standing there lurking so that's the thing that I'm ending off on"
+            }
+          ]
+        }
+      ],
       "summary": "Blunder's deadly mists are spreading, and only the final Providence Card can break the royal curse. Elspeth Spindle and Captain Ravyn Yew must plunge beyond the forest wall, guided solely by the ancient spirit trapped inside her skull.",
       "evidence_videos": [
         {
@@ -14116,6 +16714,7 @@
       "pages": 448,
       "pub_year": 2026,
       "isbn13": null,
+      "in_kindle_unlimited": null,
       "setting": [
         "court_politics"
       ],
@@ -14156,6 +16755,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Briony Rosewood finds herself trapped among the conquering invaders who crushed her home, bound by blood magic to cold commander Toven Hearst. As she schemes to bring down the occupying court, unexpected feelings complicate her quest for freedom.",
       "evidence_videos": [
         {
@@ -14179,6 +16779,121 @@
       "canonical_url": "https://romantasyguide.com/books/vine-of-hearts/"
     },
     {
+      "slug": "vows-and-ruins",
+      "title": "Vows & Ruins",
+      "author": "Helen Scheuerer",
+      "tier": "B",
+      "series": "The Legends of Thezmarr",
+      "series_slug": "the-legends-of-thezmarr",
+      "series_position": 2,
+      "series_status": null,
+      "pages": null,
+      "pub_year": 2025,
+      "isbn13": "9781965322987",
+      "in_kindle_unlimited": true,
+      "setting": [
+        "trials",
+        "war_college"
+      ],
+      "spice": {
+        "value": 3,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "Y9ccsUQnRys",
+            "t_sec": 118,
+            "quote": "the spice rating on this is still pretty high it is a three there are multiple sexually explicit scenes in the book"
+          },
+          {
+            "source": "video",
+            "video_id": "ZDiESTy439M",
+            "t_sec": 1362,
+            "quote": "I do feel like a little bit of the smut outweighed the plot more than it needed to in this book"
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "Y9ccsUQnRys",
+            "t_sec": 257,
+            "quote": "it does leave off on a little bit of a cliffhanger you guys it does so I'm going to talk about that"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "found_family",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "ZDiESTy439M",
+              "t_sec": 1210,
+              "quote": "found family yep team Kip and Cal we love them we love them love them and torch out torch is the fun Uncle"
+            }
+          ]
+        },
+        {
+          "value": "dual_pov",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "ZDiESTy439M",
+              "t_sec": 1226,
+              "quote": "dual point of view that's something different because the first book was only a single point of view if I'm not mistaken"
+            }
+          ]
+        },
+        {
+          "value": "touch_her_and_die",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "ZDiESTy439M",
+              "t_sec": 1205,
+              "quote": "touch her and die cuz he's still very protective of his girl mhm found family yep team Kip and Cal"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "ZDiESTy439M",
+              "t_sec": 1627,
+              "quote": "also keep in mind they got kidnapped because of her not very long ago but they don't hold it against her"
+            }
+          ]
+        }
+      ],
+      "summary": "Now a Guardian of Thezmarr, Thea must master her newly discovered magic while training as Wilder Hawthorne’s apprentice. As monsters invade the Mid-Realms, she struggles to balance her duty to the war swords with her forbidden feelings for her mentor.",
+      "evidence_videos": [
+        {
+          "video_id": "Y9ccsUQnRys",
+          "title": "Vows & Ruins (The Legends of Thezmarr Book 2) - Book Review w/SPOILER Section",
+          "channel": "The Fun Size Reader",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y9ccsUQnRys",
+          "views": 869
+        },
+        {
+          "video_id": "ZDiESTy439M",
+          "title": "Vows & Ruins by Helen Scheuerer Review",
+          "channel": "The Unhinged Library Podcast",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZDiESTy439M",
+          "views": 60
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/vows-and-ruins/"
+    },
+    {
       "slug": "we-free-the-stars",
       "title": "We Free the Stars",
       "author": "Hafsah Faizal",
@@ -14189,7 +16904,8 @@
       "series_status": null,
       "pages": 592,
       "pub_year": 2021,
-      "isbn13": null,
+      "isbn13": "9780374311575",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert"
       ],
@@ -14273,6 +16989,59 @@
           ]
         }
       ],
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "98hE2WlBhRc",
+              "t_sec": 965,
+              "quote": "the underlying story of this book is truly a book about trauma and how we come together with it"
+            },
+            {
+              "source": "video",
+              "video_id": "98hE2WlBhRc",
+              "t_sec": 1323,
+              "quote": "nasir having this like very awful relationship with his father but then kind of finding out that like it's not really his dad"
+            }
+          ]
+        },
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "98hE2WlBhRc",
+              "t_sec": 685,
+              "quote": "she goes back to her hometown and she finds out a bunch of people that including her mother right um and and she finds out her mom finally like stepped up"
+            },
+            {
+              "source": "video",
+              "video_id": "98hE2WlBhRc",
+              "t_sec": 2169,
+              "quote": "the theme there would be dealing with it and the grief which is something that lou has already kind of touched on"
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "9YQbYvywsLI",
+              "t_sec": 3241,
+              "quote": "it was talking about how like their their like guts and intestines were falling out i was like what she's just like"
+            },
+            {
+              "source": "video",
+              "video_id": "98hE2WlBhRc",
+              "t_sec": 1347,
+              "quote": "there was the whole like branding thing and it was me this thing for me and i was like okay if i do then don't and it was like oh yeah i'm still gonna like brand him anyway"
+            }
+          ]
+        }
+      ],
       "summary": "Magic has returned to Arawiya, but the ruthless Lion of the Night stalks the sultanate's shifting sands. Huntress Zafira and Prince Nasir must master their unstable powers and rally splintered allies before darkness swallows their world whole.",
       "evidence_videos": [
         {
@@ -14314,7 +17083,8 @@
       "series_status": null,
       "pages": 480,
       "pub_year": 2019,
-      "isbn13": null,
+      "isbn13": "9780374311544",
+      "in_kindle_unlimited": null,
       "setting": [
         "arabian_desert"
       ],
@@ -14424,6 +17194,7 @@
           ]
         }
       ],
+      "content_warnings": [],
       "summary": "Disguised as a man, Zafira braves the cursed Arz to feed her starving people, while assassin Prince Nasir executes his father's rivals. Sent to retrieve the same lost artifact on Sharr, their collision sparks unexpected passion and danger.",
       "evidence_videos": [
         {
@@ -14471,6 +17242,162 @@
       "canonical_url": "https://romantasyguide.com/books/we-hunt-the-flame/"
     },
     {
+      "slug": "what-lies-beyond-the-veil",
+      "title": "What Lies Beyond the Veil",
+      "author": "Harper L. Woods",
+      "tier": "B",
+      "series": "Of Flesh & Bone",
+      "series_slug": "of-flesh-and-bone",
+      "series_position": 1,
+      "series_status": "ongoing",
+      "pages": 400,
+      "pub_year": 2022,
+      "isbn13": "9780578374000",
+      "in_kindle_unlimited": null,
+      "setting": [
+        "fae"
+      ],
+      "spice": {
+        "value": 4,
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "Y65vp60q3XA",
+            "t_sec": 111,
+            "quote": "this book this series this author hot hot hot hot hot hot think like jalapeno hot ghost pepper chili hot definitely four out of five"
+          },
+          {
+            "source": "video",
+            "video_id": "sIHdRHs2MBU",
+            "t_sec": 157,
+            "quote": "I mean that the spicy scenes are just written They're a little bit more crude, but still, I loved it"
+          }
+        ]
+      },
+      "ending": {
+        "value": "cliffhanger",
+        "citations": [
+          {
+            "source": "video",
+            "video_id": "Kx6V8AA6Lkw",
+            "t_sec": 409,
+            "quote": "Book kind of ends on this Cliffhanger where estrea just found out kym's true identity"
+          }
+        ]
+      },
+      "tropes": [
+        {
+          "value": "fated_mates",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Y65vp60q3XA",
+              "t_sec": 289,
+              "quote": "everyone who's a mate to one of the FAE and Alzheimer gets this Mark and it's almost like a tattoo"
+            },
+            {
+              "source": "video",
+              "video_id": "Kx6V8AA6Lkw",
+              "t_sec": 135,
+              "quote": "these tattoos are called venic and they indicate that each human person is marked to be the mate of one"
+            }
+          ]
+        },
+        {
+          "value": "forbidden_love",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "AS8nWNK3eQk",
+              "t_sec": 67,
+              "quote": "What Lies Beyond the Veil by Harper L Woods is a gripping tale of magic mystery and Forbidden Love"
+            }
+          ]
+        },
+        {
+          "value": "hidden_identity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Kx6V8AA6Lkw",
+              "t_sec": 412,
+              "quote": "estrea just found out kym's true identity even though we pretty much knew it the whole time"
+            }
+          ]
+        },
+        {
+          "value": "morally_grey_hero",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "sIHdRHs2MBU",
+              "t_sec": 210,
+              "quote": "the author wrote them in a way where you can still see their motivations very clearly, and I like a good morally gray character"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "Y65vp60q3XA",
+              "t_sec": 341,
+              "quote": "you're getting people who are just immediately kind of slaughtered for lack of a better term"
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "blurb",
+              "quote": "Hunted by humans who would see me dead, and the Fae who would return me to my mate"
+            }
+          ]
+        }
+      ],
+      "summary": "Estrella Barlow flees her village after the magical Veil shatters, marking her as a Fae mate. While running from human soldiers and Fae hunters, she joins forces with Callum, a mysterious stranger who shares her dangerous mark.",
+      "evidence_videos": [
+        {
+          "video_id": "sIHdRHs2MBU",
+          "title": "What Lies Beyond the Veil (Spoiler-Free) Book Review | + Spoiler Discussion",
+          "channel": "Honest Fiction",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sIHdRHs2MBU",
+          "views": 5623
+        },
+        {
+          "video_id": "Y65vp60q3XA",
+          "title": "What Lies Beyond the Veil",
+          "channel": "Peaches 2.0",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y65vp60q3XA",
+          "views": 619
+        },
+        {
+          "video_id": "AS8nWNK3eQk",
+          "title": "what lies Beyond the Veil summery",
+          "channel": "StoryStream",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AS8nWNK3eQk",
+          "views": 283
+        },
+        {
+          "video_id": "Kx6V8AA6Lkw",
+          "title": "What Lies Beyond the Veil by Harper L. Woods | Epic Fantasy Romance Plot Breakdown",
+          "channel": "Grace Griffin",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Kx6V8AA6Lkw",
+          "views": 233
+        }
+      ],
+      "indie_spotlight": false,
+      "canonical_url": "https://romantasyguide.com/books/what-lies-beyond-the-veil/"
+    },
+    {
       "slug": "when-the-moon-hatched",
       "title": "When the Moon Hatched",
       "author": "Sarah A. Parker",
@@ -14481,7 +17408,8 @@
       "series_status": null,
       "pages": 637,
       "pub_year": 2024,
-      "isbn13": null,
+      "isbn13": "9780008710224",
+      "in_kindle_unlimited": null,
       "setting": [
         "dragons",
         "fae"
@@ -14633,6 +17561,64 @@
               "video_id": "2HT3XnaxnGE",
               "t_sec": 157,
               "quote": "if you like Brash sassy badass female characters you like a lot of banter and slow build sexual tension there are some pretty steamy scenes in here later in the book"
+            }
+          ]
+        }
+      ],
+      "content_warnings": [
+        {
+          "value": "abuse_trauma",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "tt_7640908199700286733",
+              "t_sec": 196,
+              "quote": "Rave has a ton of suppressed and fragmented memories that she works very hard to keep tucked away because her subconscious knows how painful they are."
+            },
+            {
+              "source": "video",
+              "video_id": "7NEDEUQ16ko",
+              "t_sec": 1220,
+              "quote": "Rave falls asleep and dreams of being tortured. The person hurting her with fire calls her Firelark."
+            }
+          ]
+        },
+        {
+          "value": "death_grief",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "7NEDEUQ16ko",
+              "t_sec": 1435,
+              "quote": "Elluin finds her brother and parents dead on their sleeping pallets, poisoned. Elluin watches her parents burn on the pyre."
+            }
+          ]
+        },
+        {
+          "value": "graphic_violence",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "7NEDEUQ16ko",
+              "t_sec": 180,
+              "quote": "She stabs him in the feet, thigh, and hand and carves words into his chest, words of who and what he is, and severs and takes his hand."
+            }
+          ]
+        },
+        {
+          "value": "torture_captivity",
+          "citations": [
+            {
+              "source": "video",
+              "video_id": "2HT3XnaxnGE",
+              "t_sec": 142,
+              "quote": "she is supposed to be executed but is saved from Death by someone who for all intents and purpose should be her enemy"
+            },
+            {
+              "source": "video",
+              "video_id": "eMCO-dWtLjI",
+              "t_sec": 665,
+              "quote": "She's whipped and tortured the mysterymen comes to negotiate with the prisoner next door and recognizes Rave"
             }
           ]
         }
@@ -14868,6 +17854,29 @@
       "canonical_url": "https://romantasyguide.com/reading-order/blood-and-ash/"
     },
     {
+      "slug": "court-of-ravens",
+      "name": "Court of Ravens",
+      "author": "Liv Zander",
+      "status": null,
+      "source_url": "https://www.readstead.com/series/court-of-ravens",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "Feathers So Vicious",
+          "book_slug": "feathers-so-vicious",
+          "year": 2023
+        },
+        {
+          "position": 2,
+          "title": "Shadows So Cruel",
+          "book_slug": "shadows-so-cruel",
+          "year": 2023
+        }
+      ],
+      "next_release": null,
+      "canonical_url": "https://romantasyguide.com/reading-order/court-of-ravens/"
+    },
+    {
       "slug": "crescent-city",
       "name": "Crescent City",
       "author": "Sarah J. Maas",
@@ -14948,6 +17957,41 @@
         "date_text": "TBA"
       },
       "canonical_url": "https://romantasyguide.com/reading-order/crowns-of-nyaxia/"
+    },
+    {
+      "slug": "emily-wilde",
+      "name": "Emily Wilde",
+      "author": "Heather Fawcett",
+      "status": {
+        "value": "ongoing",
+        "source_url": "https://www.penguinrandomhouse.com/series/EW2/emily-wilde/"
+      },
+      "source_url": "https://www.penguinrandomhouse.com/series/EW2/emily-wilde/",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "Emily Wilde's Encyclopaedia of Faeries",
+          "book_slug": "emily-wilde-s-encyclopaedia-of-faeries",
+          "year": 2023
+        },
+        {
+          "position": 2,
+          "title": "Emily Wilde's Map of the Otherlands",
+          "book_slug": null,
+          "year": 2024
+        },
+        {
+          "position": 3,
+          "title": "Emily Wilde's Compendium of Lost Tales",
+          "book_slug": null,
+          "year": 2025
+        }
+      ],
+      "next_release": {
+        "title": "Emily Wilde's History of Dark Faerie",
+        "date_text": "January 19, 2027"
+      },
+      "canonical_url": "https://romantasyguide.com/reading-order/emily-wilde/"
     },
     {
       "slug": "fae-and-alchemy",
@@ -15087,6 +18131,44 @@
       "canonical_url": "https://romantasyguide.com/reading-order/heartstring-duet/"
     },
     {
+      "slug": "kindred-s-curse",
+      "name": "Kindred's Curse",
+      "author": "Penn Cole",
+      "status": {
+        "value": "complete",
+        "source_url": "https://rightreadingorder.com/series/kindreds-curse-saga.html"
+      },
+      "source_url": "https://rightreadingorder.com/series/kindreds-curse-saga.html",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "Spark of the Everflame",
+          "book_slug": "spark-of-the-everflame",
+          "year": 2023
+        },
+        {
+          "position": 2,
+          "title": "Glow of the Everflame",
+          "book_slug": null,
+          "year": 2023
+        },
+        {
+          "position": 3,
+          "title": "Heat of the Everflame",
+          "book_slug": null,
+          "year": 2023
+        },
+        {
+          "position": 4,
+          "title": "Burn of the Everflame",
+          "book_slug": "burn-of-the-everflame",
+          "year": 2026
+        }
+      ],
+      "next_release": null,
+      "canonical_url": "https://romantasyguide.com/reading-order/kindred-s-curse/"
+    },
+    {
       "slug": "kingdom-of-lies",
       "name": "Kingdom of Lies",
       "author": "Stacia Stark",
@@ -15221,6 +18303,76 @@
       "canonical_url": "https://romantasyguide.com/reading-order/mages-of-the-wheel/"
     },
     {
+      "slug": "of-flesh-and-bone",
+      "name": "Of Flesh & Bone",
+      "author": "Harper L. Woods",
+      "status": {
+        "value": "ongoing",
+        "source_url": "https://www.bookseriesinorder.com/harper-l-woods/"
+      },
+      "source_url": "https://www.bookseriesinorder.com/harper-l-woods/",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "What Lies Beyond the Veil",
+          "book_slug": "what-lies-beyond-the-veil",
+          "year": 2022
+        },
+        {
+          "position": 2,
+          "title": "What Hunts Inside the Shadows",
+          "book_slug": null,
+          "year": 2022
+        },
+        {
+          "position": 3,
+          "title": "What Lurks Between the Fates",
+          "book_slug": null,
+          "year": 2023
+        },
+        {
+          "position": 4,
+          "title": "What Sleeps Within the Cove",
+          "book_slug": null,
+          "year": 2025
+        },
+        {
+          "position": 5,
+          "title": "The Heir and the Spare",
+          "book_slug": null,
+          "year": 2026
+        }
+      ],
+      "next_release": {
+        "title": "What Roams Beneath the Stars",
+        "date_text": "February 16, 2027"
+      },
+      "canonical_url": "https://romantasyguide.com/reading-order/of-flesh-and-bone/"
+    },
+    {
+      "slug": "rooks-and-ruins",
+      "name": "Rooks and Ruins",
+      "author": "F.E. Bryce",
+      "status": {
+        "value": "ongoing",
+        "source_url": "https://www.authorfebryce.com/books"
+      },
+      "source_url": "https://www.authorfebryce.com/books",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "Atonement of the Spine Cleaver",
+          "book_slug": null,
+          "year": 2023
+        }
+      ],
+      "next_release": {
+        "title": "Ascent of the Copper Dragon",
+        "date_text": "TBA"
+      },
+      "canonical_url": "https://romantasyguide.com/reading-order/rooks-and-ruins/"
+    },
+    {
       "slug": "saga-of-the-unfated",
       "name": "Saga of the Unfated",
       "author": "Danielle L. Jensen",
@@ -15296,6 +18448,29 @@
       "canonical_url": "https://romantasyguide.com/reading-order/shield-of-sparrows/"
     },
     {
+      "slug": "the-arcanum-order",
+      "name": "The Arcanum Order",
+      "author": "Chloe C. Peñaranda",
+      "status": {
+        "value": "ongoing",
+        "source_url": "https://www.booknotification.com/authors/chloe-c-penaranda/"
+      },
+      "source_url": "https://www.booknotification.com/authors/chloe-c-penaranda/",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "The Bloodfire Oath",
+          "book_slug": "the-bloodfire-oath",
+          "year": 2026
+        }
+      ],
+      "next_release": {
+        "title": "The Invictus Rebellion",
+        "date_text": "2027"
+      },
+      "canonical_url": "https://romantasyguide.com/reading-order/the-arcanum-order/"
+    },
+    {
       "slug": "the-bridge-kingdom",
       "name": "The Bridge Kingdom",
       "author": "Danielle L. Jensen",
@@ -15347,6 +18522,35 @@
       ],
       "next_release": null,
       "canonical_url": "https://romantasyguide.com/reading-order/the-bridge-kingdom/"
+    },
+    {
+      "slug": "the-crimson-moth",
+      "name": "The Crimson Moth",
+      "author": "Kristen Ciccarelli",
+      "status": {
+        "value": "ongoing",
+        "source_url": "https://kristenciccarelli.substack.com/p/surprise-two-more-crimson-moth-books"
+      },
+      "source_url": "https://kristenciccarelli.substack.com/p/surprise-two-more-crimson-moth-books",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "Heartless Hunter",
+          "book_slug": "heartless-hunter",
+          "year": 2024
+        },
+        {
+          "position": 2,
+          "title": "Rebel Witch",
+          "book_slug": "rebel-witch",
+          "year": 2025
+        }
+      ],
+      "next_release": {
+        "title": "Dark Descent",
+        "date_text": "August 3, 2027"
+      },
+      "canonical_url": "https://romantasyguide.com/reading-order/the-crimson-moth/"
     },
     {
       "slug": "the-daevabad-trilogy",
@@ -15559,6 +18763,111 @@
       "canonical_url": "https://romantasyguide.com/reading-order/the-folk-of-the-air/"
     },
     {
+      "slug": "the-fourth-element",
+      "name": "The Fourth Element",
+      "author": "Kat Ross",
+      "status": null,
+      "source_url": "https://www.goodreads.com/questions/763963-how-many-books-in-the-4th-element-series",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "The Midnight Sea",
+          "book_slug": "the-midnight-sea",
+          "year": 2016
+        },
+        {
+          "position": 2,
+          "title": "Blood of the Prophet",
+          "book_slug": null,
+          "year": 2016
+        },
+        {
+          "position": 3,
+          "title": "Queen of Chaos",
+          "book_slug": null,
+          "year": 2016
+        }
+      ],
+      "next_release": null,
+      "canonical_url": "https://romantasyguide.com/reading-order/the-fourth-element/"
+    },
+    {
+      "slug": "the-hurricane-wars",
+      "name": "The Hurricane Wars",
+      "author": "Thea Guanzon",
+      "status": null,
+      "source_url": "https://bookwormofedwards.com/book/9780063434707",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "The Hurricane Wars",
+          "book_slug": "the-hurricane-wars",
+          "year": 2023
+        },
+        {
+          "position": 2,
+          "title": "A Monsoon Rising",
+          "book_slug": null,
+          "year": 2024
+        },
+        {
+          "position": 3,
+          "title": "This Shattered Tempest",
+          "book_slug": null,
+          "year": 2026
+        }
+      ],
+      "next_release": null,
+      "canonical_url": "https://romantasyguide.com/reading-order/the-hurricane-wars/"
+    },
+    {
+      "slug": "the-legends-of-thezmarr",
+      "name": "The Legends of Thezmarr",
+      "author": "Helen Scheuerer",
+      "status": null,
+      "source_url": "https://helenscheuerer.com/the-legends-of-thezmarr-edition-guide/",
+      "reading_order": [
+        {
+          "position": 0.5,
+          "title": "An Alchemist's Vow",
+          "book_slug": null,
+          "year": 2022
+        },
+        {
+          "position": 1,
+          "title": "Blood & Steel",
+          "book_slug": "blood-and-steel",
+          "year": 2023
+        },
+        {
+          "position": 1.5,
+          "title": "Slaying the Shadow Prince",
+          "book_slug": null,
+          "year": 2023
+        },
+        {
+          "position": 2,
+          "title": "Vows & Ruins",
+          "book_slug": "vows-and-ruins",
+          "year": 2023
+        },
+        {
+          "position": 3,
+          "title": "Fate & Furies",
+          "book_slug": null,
+          "year": 2024
+        },
+        {
+          "position": 4,
+          "title": "Shadow & Storms",
+          "book_slug": null,
+          "year": 2024
+        }
+      ],
+      "next_release": null,
+      "canonical_url": "https://romantasyguide.com/reading-order/the-legends-of-thezmarr/"
+    },
+    {
       "slug": "the-lightlark-saga",
       "name": "The Lightlark Saga",
       "author": "Alex Aster",
@@ -15615,19 +18924,19 @@
         {
           "position": 2,
           "title": "Glint",
-          "book_slug": null,
+          "book_slug": "glint",
           "year": 2021
         },
         {
           "position": 3,
           "title": "Gleam",
-          "book_slug": null,
+          "book_slug": "gleam",
           "year": 2021
         },
         {
           "position": 4,
           "title": "Glow",
-          "book_slug": null,
+          "book_slug": "glow",
           "year": 2022
         },
         {
@@ -16047,6 +19356,77 @@
         "date_text": "April 13, 2027"
       },
       "canonical_url": "https://romantasyguide.com/reading-order/wicked-games/"
+    },
+    {
+      "slug": "wraith-kings",
+      "name": "Wraith Kings",
+      "author": "Grace Draven",
+      "status": {
+        "value": "ongoing",
+        "source_url": "https://www.bookseriesinorder.com/grace-draven/"
+      },
+      "source_url": "https://www.bookseriesinorder.com/grace-draven/",
+      "reading_order": [
+        {
+          "position": 1,
+          "title": "Radiance",
+          "book_slug": "radiance",
+          "year": 2015
+        },
+        {
+          "position": 1.5,
+          "title": "Night Tide",
+          "book_slug": null,
+          "year": 2018
+        },
+        {
+          "position": 1.6,
+          "title": "Lover of Thorns and Holy Gods",
+          "book_slug": null,
+          "year": 2016
+        },
+        {
+          "position": 2,
+          "title": "Eidolon",
+          "book_slug": null,
+          "year": 2016
+        },
+        {
+          "position": 2.3,
+          "title": "In the Darkest Midnight",
+          "book_slug": null,
+          "year": 2018
+        },
+        {
+          "position": 2.6,
+          "title": "A Wilderness of Glass",
+          "book_slug": null,
+          "year": 2019
+        },
+        {
+          "position": 2.9,
+          "title": "A Memory of Summer",
+          "book_slug": null,
+          "year": 2021
+        },
+        {
+          "position": 3,
+          "title": "The Ippos King",
+          "book_slug": null,
+          "year": 2020
+        },
+        {
+          "position": 3.1,
+          "title": "Black Hellebore",
+          "book_slug": null,
+          "year": 2025
+        }
+      ],
+      "next_release": {
+        "title": "The Nomas King",
+        "date_text": "TBA"
+      },
+      "canonical_url": "https://romantasyguide.com/reading-order/wraith-kings/"
     },
     {
       "slug": "zodiac-academy",
