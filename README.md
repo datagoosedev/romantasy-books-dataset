@@ -69,10 +69,6 @@ print(done[["series_name", "author", "published_books", "canonical_url"]])
 - **Series status (`complete`, `ongoing`):** Verified against official author, publisher, or Wikipedia pages (`>=80%` title coverage required).
 - **Indie disclosure:** `Captivated` (`indie_spotlight=True`) is tagged `Indie pick` (written by the site creator's mom) and receives zero ranking or scoring boosts.
 
-## Pipeline & Transcript Tooling
-
-Timestamped BookTube & BookTok transcript verification in our ingestion pipeline uses [Supadata](https://supadata.ai/?ref=romantasyguide) *(developer referral link; all dataset CSV/JSON files remain 100% affiliate-free)*.
-
 ## License & Attribution
 
 Released for non-commercial research and analysis under [CC-BY-NC-4.0](LICENSE). Please link back to [RomantasyGuide](https://romantasyguide.com/) when redistributing or building on this dataset.
